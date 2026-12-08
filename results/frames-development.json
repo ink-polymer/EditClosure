@@ -1,0 +1,204 @@
+{
+  "stage": "native_frames_test_scores",
+  "frames": 1384,
+  "dialogues": 212,
+  "native_history_links": 635,
+  "link_dialogues": 192,
+  "metric_order": [
+    "state",
+    "copy_source"
+  ],
+  "scores_percent": {
+    "candidate": [
+      10.331195565828615,
+      58.31518452173363
+    ],
+    "fixed_plan": [
+      10.096311584009959,
+      57.63779527559055
+    ],
+    "rules_on_independent": [
+      10.331118699514509,
+      58.750833187349734
+    ],
+    "trippy_mpnet": [
+      7.157659017414582,
+      57.76289537584849
+    ],
+    "rules_off_independent": [
+      10.331118699514509,
+      57.76289537584849
+    ],
+    "rules_off_closed": [
+      10.331195565828615,
+      57.23661230707244
+    ]
+  },
+  "candidate_vs_controls": {
+    "state": {
+      "candidate_pct": 10.331195565828615,
+      "denominator": 1384,
+      "comparisons": {
+        "fixed_plan": {
+          "baseline_pct": 10.096311584009959,
+          "delta_pp": 0.23488398181865638,
+          "ci_pp": [
+            -0.20111854564670686,
+            0.7230513336693736
+          ],
+          "verdict": "inconclusive",
+          "passed": false
+        },
+        "rules_on_independent": {
+          "baseline_pct": 10.331118699514509,
+          "delta_pp": 7.686631410650596e-05,
+          "ci_pp": [
+            0.0,
+            0.0005187556250388515
+          ],
+          "verdict": "inconclusive",
+          "passed": false
+        },
+        "trippy_mpnet": {
+          "baseline_pct": 7.157659017414582,
+          "delta_pp": 3.1735365484140354,
+          "ci_pp": [
+            1.1118905453213717,
+            5.743498835709996
+          ],
+          "verdict": "win",
+          "passed": true
+        }
+      }
+    },
+    "copy_source": {
+      "candidate_pct": 58.31518452173363,
+      "denominator": 635,
+      "comparisons": {
+        "fixed_plan": {
+          "baseline_pct": 57.63779527559055,
+          "delta_pp": 0.6773892461430552,
+          "ci_pp": [
+            -2.17365029868188,
+            3.8483240591483483
+          ],
+          "verdict": "inconclusive",
+          "passed": false
+        },
+        "rules_on_independent": {
+          "baseline_pct": 58.750833187349734,
+          "delta_pp": -0.43564866561611876,
+          "ci_pp": [
+            -3.30251568654,
+            2.1444805233041797
+          ],
+          "verdict": "inconclusive",
+          "passed": false
+        },
+        "trippy_mpnet": {
+          "baseline_pct": 57.76289537584849,
+          "delta_pp": 0.5522891458851377,
+          "ci_pp": [
+            -2.2283719373019943,
+            3.7444995825020206
+          ],
+          "verdict": "inconclusive",
+          "passed": false
+        }
+      }
+    }
+  },
+  "family": 396,
+  "bootstrap_draws": 500000,
+  "factorial_paired_pp": {
+    "rules_at_independent": {
+      "state": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "copy_source": [
+        0.9879378115012563,
+        -1.6054578644328883,
+        4.344772807661428
+      ]
+    },
+    "rules_at_closed": {
+      "state": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "copy_source": [
+        1.078572214661185,
+        -0.8757975984072507,
+        3.3330800469145805
+      ]
+    },
+    "closure_without_rules": {
+      "state": [
+        7.686631410650596e-05,
+        0.0,
+        0.0005187556250388515
+      ],
+      "copy_source": [
+        -0.5262830687760474,
+        -2.6411850533214323,
+        1.4982165925152982
+      ]
+    },
+    "closure_with_rules": {
+      "state": [
+        7.686631410650596e-05,
+        0.0,
+        0.0005187556250388515
+      ],
+      "copy_source": [
+        -0.43564866561611876,
+        -3.30251568654,
+        2.1444805233041797
+      ]
+    },
+    "interaction": {
+      "state": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "copy_source": [
+        0.09063440315992854,
+        -1.996968340230694,
+        1.7142715047611803
+      ]
+    }
+  },
+  "factorial_prediction_change_frames": {
+    "rules_at_independent": 75,
+    "rules_at_closed": 60,
+    "closure_without_rules": 677,
+    "closure_with_rules": 689
+  },
+  "read_slots": {
+    "dst_city": 391,
+    "str_date": 405,
+    "or_city": 256,
+    "price": 57,
+    "intent": 73,
+    "seat": 33,
+    "n_adults": 29,
+    "category": 33,
+    "budget": 36,
+    "max_duration": 3,
+    "name": 23,
+    "beach": 1,
+    "end_date": 19,
+    "n_children": 8,
+    "action": 2,
+    "duration": 10,
+    "museum": 1,
+    "park": 2,
+    "university": 1,
+    "flex": 1
+  },
+  "passed": false
+}

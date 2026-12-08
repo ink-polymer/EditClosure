@@ -1,0 +1,634 @@
+[
+  {
+    "table": 1,
+    "label": "tab:dmrmain",
+    "caption_tex": "DMR official test with one shared read per frame (912 frames and 1,025 links). Candidate rows give absolute accuracy. Other rows give \\method{} minus control with adjusted 95\\% dialogue-paired intervals in pp. Both GNNCoref arms also share the matching decoder.",
+    "rows_tex": [
+      [
+        "Method or control",
+        "Joint COPY state",
+        "Source type",
+        "Exact address"
+      ],
+      [
+        "\\multicolumn{4}{@{}l}{\\emph{Factual response}}\\\\"
+      ],
+      [
+        "\\method{} (\\%)",
+        "79.61",
+        "90.93",
+        "86.54"
+      ],
+      [
+        "Locked plan",
+        "\\band{0}{0}{0}",
+        "\\band{0}{0}{0}",
+        "\\band{0}{0}{0}"
+      ],
+      [
+        "Independent slots",
+        "\\band{+0.11}{0}{0.78}",
+        "\\band{+2.34}{0.42}{5.16}",
+        "\\band{+2.63}{0.60}{5.53}"
+      ],
+      [
+        "Same-start INFORM/REFER",
+        "\\band{-0.55}{-2.25}{0.55}",
+        "\\band{+4.10}{0.94}{7.76}",
+        "\\band{+8.39}{4.15}{13.03}"
+      ],
+      [
+        "GNNCoref, linear",
+        "\\band{+44.63}{35.74}{53.52}",
+        "\\band{+46.73}{37.15}{56.32}",
+        "\\band{+45.76}{35.93}{55.41}"
+      ],
+      [
+        "GNNCoref, bilinear",
+        "\\band{+44.19}{35.42}{52.94}",
+        "\\band{+46.83}{37.32}{56.56}",
+        "\\band{+45.56}{36.00}{55.16}"
+      ],
+      [
+        "\\multicolumn{4}{@{}l}{\\emph{25\\% uniform replacement}}\\\\"
+      ],
+      [
+        "\\method{} (\\%)",
+        "61.53",
+        "90.93",
+        "86.54"
+      ],
+      [
+        "Locked plan",
+        "\\band{0}{0}{0}",
+        "\\band{0}{0}{0}",
+        "\\band{0}{0}{0}"
+      ],
+      [
+        "Independent slots",
+        "\\band{+0.09}{0}{0.64}",
+        "\\band{+2.34}{0.42}{5.16}",
+        "\\band{+2.61}{0.60}{5.51}"
+      ],
+      [
+        "Same-start INFORM/REFER",
+        "\\band{-0.41}{-1.70}{0.46}",
+        "\\band{+4.10}{0.94}{7.76}",
+        "\\band{+8.39}{4.15}{13.03}"
+      ],
+      [
+        "GNNCoref, linear",
+        "\\band{+34.18}{27.35}{41.06}",
+        "\\band{+46.74}{37.16}{56.34}",
+        "\\band{+45.77}{35.95}{55.42}"
+      ],
+      [
+        "GNNCoref, bilinear",
+        "\\band{+33.91}{27.19}{40.69}",
+        "\\band{+46.83}{37.32}{56.56}",
+        "\\band{+45.56}{36.00}{55.16}"
+      ]
+    ]
+  },
+  {
+    "table": 2,
+    "label": "tab:dmrfactmain",
+    "caption_tex": "DMR test factorial at shared factual reads. Joint state, source type, exact address, and plan feasibility are in percent.",
+    "rows_tex": [
+      [
+        "Rules",
+        "Decoder",
+        "State",
+        "Type",
+        "Addr.",
+        "Valid"
+      ],
+      [
+        "Off",
+        "Independent",
+        "79.50",
+        "88.59",
+        "83.90",
+        "97.59"
+      ],
+      [
+        "Off",
+        "Closed",
+        "79.61",
+        "90.93",
+        "86.54",
+        "100.00"
+      ],
+      [
+        "On",
+        "Independent",
+        "79.50",
+        "88.59",
+        "83.90",
+        "97.59"
+      ],
+      [
+        "On",
+        "Closed",
+        "79.61",
+        "90.93",
+        "86.54",
+        "100.00"
+      ]
+    ]
+  },
+  {
+    "table": 3,
+    "label": "tab:dmracqmain",
+    "caption_tex": "DMR test joint-state differences with the decoder fixed, in pp with adjusted 95\\% intervals. Random value keeps the terminal selector's address.",
+    "rows_tex": [
+      [
+        "Control",
+        "Factual",
+        "IID-25"
+      ],
+      [
+        "Most recent",
+        "\\band{+2.52}{0.45}{4.98}",
+        "\\band{+1.72}{0.14}{3.60}"
+      ],
+      [
+        "\\ec{}",
+        "\\band{+1.21}{-0.22}{3.01}",
+        "\\band{+0.78}{-0.32}{2.15}"
+      ],
+      [
+        "Mutual info.",
+        "\\band{+0.33}{0}{1.29}",
+        "\\band{+0.21}{-0.17}{0.95}"
+      ],
+      [
+        "Random addr.",
+        "\\band{+4.35}{2.04}{7.08}",
+        "\\band{+2.85}{1.02}{5.01}"
+      ],
+      [
+        "Zero read",
+        "\\band{+57.35}{47.40}{66.86}",
+        "\\band{+39.27}{30.43}{47.49}"
+      ],
+      [
+        "Random value",
+        "\\band{+72.31}{65.27}{78.70}",
+        "\\band{+54.23}{48.95}{59.03}"
+      ]
+    ]
+  },
+  {
+    "table": 4,
+    "label": "tab:matchcostmain",
+    "caption_tex": "Equal-output CPU time in ms. DMR uses plain matching and measures the post-read stage. Version conflicts measure the solver with the certificate and exact fallback.",
+    "rows_tex": [
+      [
+        "Case",
+        "Closed search",
+        "Matching variant"
+      ],
+      [
+        "DMR factual",
+        "32.26",
+        "13.14"
+      ],
+      [
+        "DMR IID-25 draw",
+        "68.69",
+        "13.15"
+      ],
+      [
+        "Version conflicts",
+        "161.33",
+        "52.11"
+      ]
+    ]
+  },
+  {
+    "table": 5,
+    "label": "tab:versionsmain",
+    "caption_tex": "Controlled version conflicts at 25\\% replacement. Five-slot exact-match differences are closed search minus control in pp with adjusted 95\\% intervals.",
+    "rows_tex": [
+      [
+        "Overwrite",
+        "Ends",
+        "Plain match",
+        "Value repair"
+      ],
+      [
+        "None",
+        "Shared",
+        "\\band{+0.47}{0.13}{1.01}",
+        "\\band{+0.0010}{-0.09}{0.08}"
+      ],
+      [
+        "None",
+        "Distinct",
+        "\\band{+1.18}{0.45}{2.14}",
+        "\\band{-0.02}{-0.18}{0.07}"
+      ],
+      [
+        "Same value",
+        "Shared",
+        "\\band{+0.50}{0.10}{1.28}",
+        "\\band{-0.0088}{-0.11}{0.05}"
+      ],
+      [
+        "Same value",
+        "Distinct",
+        "\\band{+0.46}{0.07}{1.32}",
+        "\\band{+0.03}{-0.02}{0.12}"
+      ],
+      [
+        "New value",
+        "Shared",
+        "\\band{+0.25}{0.04}{0.57}",
+        "\\band{+0.0026}{-0.05}{0.08}"
+      ],
+      [
+        "New value",
+        "Distinct",
+        "\\band{+0.55}{0.16}{1.07}",
+        "\\band{+0.0037}{-0.04}{0.07}"
+      ]
+    ]
+  },
+  {
+    "table": 6,
+    "label": "tab:statebench",
+    "caption_tex": "Independent StateBench comparison on 500 routed programs. Each terminal state has 17 entries, including unset registers. The final column counts adjusted wins, exact-equivalence ties, and losses of \\method{} across the 25 cells for each control.",
+    "rows_tex": [
+      [
+        "Method",
+        "States",
+        "Registers",
+        "W/T/L"
+      ],
+      [
+        "\\method{}",
+        "\\textbf{500}",
+        "\\textbf{8,500}",
+        "--"
+      ],
+      [
+        "Routed integer reference",
+        "\\textbf{500}",
+        "\\textbf{8,500}",
+        "$0/25/0$"
+      ],
+      [
+        "Whole Qwen3",
+        "0",
+        "2,888",
+        "$25/0/0$"
+      ],
+      [
+        "Whole Qwen3 + LoRA",
+        "0",
+        "3,048",
+        "$25/0/0$"
+      ],
+      [
+        "Retrained author NFSM",
+        "0",
+        "3,318",
+        "$25/0/0$"
+      ]
+    ]
+  },
+  {
+    "table": 7,
+    "label": "tab:dagmain",
+    "caption_tex": "Independent DAG terminal exact match (\\%) after 128 edits. Each column contains 160 trajectories from 32 templates.",
+    "rows_tex": [
+      [
+        "Executor",
+        "In-dist.",
+        "Struct.",
+        "Size",
+        "Joint"
+      ],
+      [
+        "\\method{}",
+        "\\textbf{100}",
+        "\\textbf{100}",
+        "\\textbf{100}",
+        "\\textbf{100}"
+      ],
+      [
+        "Symbolic reference",
+        "\\textbf{100}",
+        "\\textbf{100}",
+        "\\textbf{100}",
+        "\\textbf{100}"
+      ],
+      [
+        "Direct or re-encode",
+        "80.62",
+        "29.38",
+        "47.50",
+        "0.62"
+      ],
+      [
+        "Initial state",
+        "32.50",
+        "14.38",
+        "20.00",
+        "0.00"
+      ],
+      [
+        "Cached context",
+        "16.25",
+        "8.12",
+        "3.12",
+        "0.00"
+      ],
+      [
+        "Preserve + Align",
+        "0.00",
+        "0.00",
+        "0.00",
+        "0.00"
+      ]
+    ]
+  },
+  {
+    "table": 8,
+    "label": "tab:cost",
+    "caption_tex": "CPU execution cost on 640 locked DAG trajectories at identical output. Gate calls count only updates. The median over 12 rounds includes parsing, initialization, updates, and state output.",
+    "rows_tex": [
+      [
+        "Execution policy",
+        "Gate calls",
+        "Time (ms)"
+      ],
+      [
+        "All nodes",
+        "776,920",
+        "561.60"
+      ],
+      [
+        "Root descendants",
+        "477,127",
+        "436.85"
+      ],
+      [
+        "Closed queue",
+        "247,367",
+        "387.62"
+      ],
+      [
+        "Closed queue, bitmap schedule",
+        "247,367",
+        "346.51"
+      ]
+    ]
+  },
+  {
+    "table": 9,
+    "label": "tab:dialogue",
+    "caption_tex": "Archived one-read dialogue reproduction at 25\\% uniform replacement. The state metric is five-slot exact match for the English groups and categorical service-state exact match for SGD. Differences compare with the paired \\ec{} control and include 95\\% adjusted intervals in pp. COPY annotations apply to the English groups.",
+    "rows_tex": [
+      [
+        "Cohort",
+        "Frames",
+        "Dialogues",
+        "State (\\%)",
+        "State difference",
+        "COPY (\\%)",
+        "COPY difference"
+      ],
+      [
+        "CrossWOZ-EN official",
+        "183",
+        "69",
+        "82.36",
+        "\\band{+10.09}{1.16}{20.63}",
+        "98.59",
+        "\\band{+3.46}{-0.20}{10.81}"
+      ],
+      [
+        "DSTC9 English",
+        "100",
+        "35",
+        "56.98",
+        "\\band{+14.23}{1.20}{32.60}",
+        "97.69",
+        "\\band{+6.25}{0}{18.29}"
+      ],
+      [
+        "CrossWOZ-EN route suppl.",
+        "76",
+        "37",
+        "52.30",
+        "\\band{+8.21}{0.60}{21.88}",
+        "79.86",
+        "\\band{+14.58}{3.62}{28.77}"
+      ],
+      [
+        "SGD official multiservice",
+        "4,308",
+        "1,541",
+        "66.05",
+        "\\band{+1.36}{0.38}{2.38}",
+        "--",
+        "--"
+      ],
+      [
+        "SGD additional multiservice",
+        "10,562",
+        "3,937",
+        "77.88",
+        "\\band{+0.32}{0.008}{0.71}",
+        "--",
+        "--"
+      ]
+    ]
+  },
+  {
+    "table": 10,
+    "label": "tab:factormain",
+    "caption_tex": "Archived English ablation at 25\\% replacement. Columns change the full post-read pipeline at the \\ec{} address or change the address with the full decoder fixed. Five-slot differences are pp with adjusted 95\\% intervals.",
+    "rows_tex": [
+      [
+        "Cohort",
+        "Fixed address",
+        "Fixed decoder"
+      ],
+      [
+        "CrossWOZ-EN",
+        "\\band{+9.28}{1.78}{17.80}",
+        "\\band{+0.815}{-0.013}{4.203}"
+      ],
+      [
+        "DSTC9",
+        "\\band{+12.74}{1.29}{28.81}",
+        "\\band{+1.491}{-0.045}{8.262}"
+      ],
+      [
+        "Route suppl.",
+        "\\band{+8.21}{0.97}{20.11}",
+        "\\band{0}{0}{0}"
+      ]
+    ]
+  },
+  {
+    "table": 11,
+    "label": "tab:sgdmain",
+    "caption_tex": "SGD archived exact match (\\%) across corruption channels. Calibrated and hard write use the same address. The analytical, calibrated, and \\ec{} policies share a channel-aware decoder.",
+    "rows_tex": [
+      [
+        "Channel",
+        "Analytical",
+        "\\ec{}",
+        "Calibrated",
+        "Hard write"
+      ],
+      [
+        "Clean",
+        "78.30",
+        "78.18",
+        "77.44",
+        "77.44"
+      ],
+      [
+        "IID 10\\%",
+        "71.49",
+        "70.97",
+        "70.90",
+        "71.75"
+      ],
+      [
+        "IID 25\\%",
+        "65.53",
+        "64.69",
+        "64.92",
+        "62.31"
+      ],
+      [
+        "IID 40\\%",
+        "61.27",
+        "60.32",
+        "61.03",
+        "53.61"
+      ],
+      [
+        "Burst 25\\%",
+        "65.53",
+        "64.69",
+        "64.92",
+        "62.31"
+      ],
+      [
+        "Biased 25\\%",
+        "62.66",
+        "61.95",
+        "62.11",
+        "57.03"
+      ]
+    ]
+  },
+  {
+    "table": 12,
+    "label": "tab:bitodtest",
+    "caption_tex": "Locked BiToD test at one read and 25\\% replacement. Exact match is in percent. Differences are \\method{} minus control in pp with adjusted 95\\% intervals. The last three controls share its read address.",
+    "rows_tex": [
+      [
+        "Method",
+        "Exact",
+        "Difference"
+      ],
+      [
+        "\\method{}",
+        "86.958",
+        "--"
+      ],
+      [
+        "Independent slots",
+        "85.496",
+        "\\band{+1.462}{-1.444}{4.980}"
+      ],
+      [
+        "\\ec{}",
+        "86.898",
+        "\\band{+0.060}{-0.0054}{0.214}"
+      ],
+      [
+        "Mutual information",
+        "86.892",
+        "\\band{+0.065}{0.00024}{0.220}"
+      ],
+      [
+        "Locked plan",
+        "86.958",
+        "\\band{-0.00044}{-0.0025}{0}"
+      ],
+      [
+        "Slot marginal MAP",
+        "86.952",
+        "\\band{+0.0054}{0}{0.0227}"
+      ],
+      [
+        "Public rules removed",
+        "39.982",
+        "\\band{+46.975}{37.011}{57.171}"
+      ]
+    ]
+  },
+  {
+    "table": 13,
+    "label": "tab:frames",
+    "caption_tex": "Microsoft Frames development contrasts at identical addresses under 25\\% replacement. TripPy starts from the same read-conditioned state. Entries are candidate-minus-control pp with adjusted 95\\% intervals.",
+    "rows_tex": [
+      [
+        "Control",
+        "Five-slot exact",
+        "COPY source"
+      ],
+      [
+        "Locked plan",
+        "\\band{+6.96}{4.81}{9.41}",
+        "\\band{+0.438}{-0.465}{1.416}"
+      ],
+      [
+        "Independent",
+        "\\band{+4.18}{2.15}{6.42}",
+        "\\band{+0.127}{-1.028}{1.216}"
+      ],
+      [
+        "TripPy",
+        "\\band{+14.42}{10.59}{18.40}",
+        "\\band{+0.107}{-1.047}{1.179}"
+      ]
+    ]
+  },
+  {
+    "table": 14,
+    "label": "tab:budgetmain",
+    "caption_tex": "Controlled correlated models with two unit-cost reads and a shared true law and joint MAP decoder. Entries are optimal fixed set minus control in pp, with adjusted 95\\% intervals.",
+    "rows_tex": [
+      [
+        "Acquisition control",
+        "Joint exact match"
+      ],
+      [
+        "Historical mutual information",
+        "\\band{+3.40}{2.73}{4.13}"
+      ],
+      [
+        "Terminal mutual information",
+        "\\band{+0.34}{0.20}{0.50}"
+      ],
+      [
+        "Adaptive \\ec{}",
+        "\\band{+0.85}{0.13}{1.68}"
+      ],
+      [
+        "Optimal adaptive",
+        "\\band{-1.81}{-2.15}{-1.49}"
+      ]
+    ]
+  }
+]

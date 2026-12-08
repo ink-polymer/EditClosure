@@ -1,0 +1,1355 @@
+{
+  "family": 100,
+  "cells": [
+    {
+      "bucket": "16k",
+      "family": "aperiodic",
+      "cases": 20,
+      "exact": {
+        "projected": 20,
+        "routed_nfsm": 20,
+        "qwen_full": 0,
+        "qwen_lora": 0,
+        "official_nfsm": 0
+      },
+      "comparisons": {
+        "routed_nfsm": {
+          "rule": "per_case_equivalence",
+          "verdict": "tie",
+          "passed": true,
+          "paired_pp": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "qwen_full": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "qwen_lora": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "official_nfsm": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        }
+      }
+    },
+    {
+      "bucket": "16k",
+      "family": "periodic",
+      "cases": 20,
+      "exact": {
+        "projected": 20,
+        "routed_nfsm": 20,
+        "qwen_full": 0,
+        "qwen_lora": 0,
+        "official_nfsm": 0
+      },
+      "comparisons": {
+        "routed_nfsm": {
+          "rule": "per_case_equivalence",
+          "verdict": "tie",
+          "passed": true,
+          "paired_pp": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "qwen_full": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "qwen_lora": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "official_nfsm": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        }
+      }
+    },
+    {
+      "bucket": "16k",
+      "family": "r-trivial",
+      "cases": 20,
+      "exact": {
+        "projected": 20,
+        "routed_nfsm": 20,
+        "qwen_full": 0,
+        "qwen_lora": 0,
+        "official_nfsm": 0
+      },
+      "comparisons": {
+        "routed_nfsm": {
+          "rule": "per_case_equivalence",
+          "verdict": "tie",
+          "passed": true,
+          "paired_pp": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "qwen_full": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "qwen_lora": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "official_nfsm": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        }
+      }
+    },
+    {
+      "bucket": "16k",
+      "family": "solvable",
+      "cases": 20,
+      "exact": {
+        "projected": 20,
+        "routed_nfsm": 20,
+        "qwen_full": 0,
+        "qwen_lora": 0,
+        "official_nfsm": 0
+      },
+      "comparisons": {
+        "routed_nfsm": {
+          "rule": "per_case_equivalence",
+          "verdict": "tie",
+          "passed": true,
+          "paired_pp": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "qwen_full": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "qwen_lora": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "official_nfsm": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        }
+      }
+    },
+    {
+      "bucket": "32k",
+      "family": "aperiodic",
+      "cases": 20,
+      "exact": {
+        "projected": 20,
+        "routed_nfsm": 20,
+        "qwen_full": 0,
+        "qwen_lora": 0,
+        "official_nfsm": 0
+      },
+      "comparisons": {
+        "routed_nfsm": {
+          "rule": "per_case_equivalence",
+          "verdict": "tie",
+          "passed": true,
+          "paired_pp": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "qwen_full": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "qwen_lora": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "official_nfsm": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        }
+      }
+    },
+    {
+      "bucket": "32k",
+      "family": "periodic",
+      "cases": 20,
+      "exact": {
+        "projected": 20,
+        "routed_nfsm": 20,
+        "qwen_full": 0,
+        "qwen_lora": 0,
+        "official_nfsm": 0
+      },
+      "comparisons": {
+        "routed_nfsm": {
+          "rule": "per_case_equivalence",
+          "verdict": "tie",
+          "passed": true,
+          "paired_pp": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "qwen_full": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "qwen_lora": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "official_nfsm": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        }
+      }
+    },
+    {
+      "bucket": "32k",
+      "family": "r-trivial",
+      "cases": 20,
+      "exact": {
+        "projected": 20,
+        "routed_nfsm": 20,
+        "qwen_full": 0,
+        "qwen_lora": 0,
+        "official_nfsm": 0
+      },
+      "comparisons": {
+        "routed_nfsm": {
+          "rule": "per_case_equivalence",
+          "verdict": "tie",
+          "passed": true,
+          "paired_pp": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "qwen_full": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "qwen_lora": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "official_nfsm": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        }
+      }
+    },
+    {
+      "bucket": "32k",
+      "family": "solvable",
+      "cases": 20,
+      "exact": {
+        "projected": 20,
+        "routed_nfsm": 20,
+        "qwen_full": 0,
+        "qwen_lora": 0,
+        "official_nfsm": 0
+      },
+      "comparisons": {
+        "routed_nfsm": {
+          "rule": "per_case_equivalence",
+          "verdict": "tie",
+          "passed": true,
+          "paired_pp": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "qwen_full": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "qwen_lora": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "official_nfsm": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        }
+      }
+    },
+    {
+      "bucket": "4k",
+      "family": "aperiodic",
+      "cases": 20,
+      "exact": {
+        "projected": 20,
+        "routed_nfsm": 20,
+        "qwen_full": 0,
+        "qwen_lora": 0,
+        "official_nfsm": 0
+      },
+      "comparisons": {
+        "routed_nfsm": {
+          "rule": "per_case_equivalence",
+          "verdict": "tie",
+          "passed": true,
+          "paired_pp": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "qwen_full": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "qwen_lora": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "official_nfsm": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        }
+      }
+    },
+    {
+      "bucket": "4k",
+      "family": "periodic",
+      "cases": 20,
+      "exact": {
+        "projected": 20,
+        "routed_nfsm": 20,
+        "qwen_full": 0,
+        "qwen_lora": 0,
+        "official_nfsm": 0
+      },
+      "comparisons": {
+        "routed_nfsm": {
+          "rule": "per_case_equivalence",
+          "verdict": "tie",
+          "passed": true,
+          "paired_pp": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "qwen_full": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "qwen_lora": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "official_nfsm": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        }
+      }
+    },
+    {
+      "bucket": "4k",
+      "family": "r-trivial",
+      "cases": 20,
+      "exact": {
+        "projected": 20,
+        "routed_nfsm": 20,
+        "qwen_full": 0,
+        "qwen_lora": 0,
+        "official_nfsm": 0
+      },
+      "comparisons": {
+        "routed_nfsm": {
+          "rule": "per_case_equivalence",
+          "verdict": "tie",
+          "passed": true,
+          "paired_pp": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "qwen_full": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "qwen_lora": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "official_nfsm": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        }
+      }
+    },
+    {
+      "bucket": "4k",
+      "family": "solvable",
+      "cases": 20,
+      "exact": {
+        "projected": 20,
+        "routed_nfsm": 20,
+        "qwen_full": 0,
+        "qwen_lora": 0,
+        "official_nfsm": 0
+      },
+      "comparisons": {
+        "routed_nfsm": {
+          "rule": "per_case_equivalence",
+          "verdict": "tie",
+          "passed": true,
+          "paired_pp": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "qwen_full": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "qwen_lora": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "official_nfsm": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        }
+      }
+    },
+    {
+      "bucket": "cube-painting",
+      "family": "aperiodic",
+      "cases": 20,
+      "exact": {
+        "projected": 20,
+        "routed_nfsm": 20,
+        "qwen_full": 0,
+        "qwen_lora": 0,
+        "official_nfsm": 0
+      },
+      "comparisons": {
+        "routed_nfsm": {
+          "rule": "per_case_equivalence",
+          "verdict": "tie",
+          "passed": true,
+          "paired_pp": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "qwen_full": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "qwen_lora": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "official_nfsm": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        }
+      }
+    },
+    {
+      "bucket": "cube-painting",
+      "family": "periodic",
+      "cases": 20,
+      "exact": {
+        "projected": 20,
+        "routed_nfsm": 20,
+        "qwen_full": 0,
+        "qwen_lora": 0,
+        "official_nfsm": 0
+      },
+      "comparisons": {
+        "routed_nfsm": {
+          "rule": "per_case_equivalence",
+          "verdict": "tie",
+          "passed": true,
+          "paired_pp": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "qwen_full": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "qwen_lora": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "official_nfsm": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        }
+      }
+    },
+    {
+      "bucket": "cube-painting",
+      "family": "r-trivial",
+      "cases": 20,
+      "exact": {
+        "projected": 20,
+        "routed_nfsm": 20,
+        "qwen_full": 0,
+        "qwen_lora": 0,
+        "official_nfsm": 0
+      },
+      "comparisons": {
+        "routed_nfsm": {
+          "rule": "per_case_equivalence",
+          "verdict": "tie",
+          "passed": true,
+          "paired_pp": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "qwen_full": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "qwen_lora": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "official_nfsm": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        }
+      }
+    },
+    {
+      "bucket": "people-in-rooms",
+      "family": "aperiodic",
+      "cases": 20,
+      "exact": {
+        "projected": 20,
+        "routed_nfsm": 20,
+        "qwen_full": 0,
+        "qwen_lora": 0,
+        "official_nfsm": 0
+      },
+      "comparisons": {
+        "routed_nfsm": {
+          "rule": "per_case_equivalence",
+          "verdict": "tie",
+          "passed": true,
+          "paired_pp": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "qwen_full": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "qwen_lora": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "official_nfsm": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        }
+      }
+    },
+    {
+      "bucket": "people-in-rooms",
+      "family": "periodic",
+      "cases": 20,
+      "exact": {
+        "projected": 20,
+        "routed_nfsm": 20,
+        "qwen_full": 0,
+        "qwen_lora": 0,
+        "official_nfsm": 0
+      },
+      "comparisons": {
+        "routed_nfsm": {
+          "rule": "per_case_equivalence",
+          "verdict": "tie",
+          "passed": true,
+          "paired_pp": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "qwen_full": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "qwen_lora": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "official_nfsm": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        }
+      }
+    },
+    {
+      "bucket": "people-in-rooms",
+      "family": "r-trivial",
+      "cases": 20,
+      "exact": {
+        "projected": 20,
+        "routed_nfsm": 20,
+        "qwen_full": 0,
+        "qwen_lora": 0,
+        "official_nfsm": 0
+      },
+      "comparisons": {
+        "routed_nfsm": {
+          "rule": "per_case_equivalence",
+          "verdict": "tie",
+          "passed": true,
+          "paired_pp": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "qwen_full": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "qwen_lora": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "official_nfsm": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        }
+      }
+    },
+    {
+      "bucket": "spreadsheet-cells-modular",
+      "family": "aperiodic",
+      "cases": 20,
+      "exact": {
+        "projected": 20,
+        "routed_nfsm": 20,
+        "qwen_full": 0,
+        "qwen_lora": 0,
+        "official_nfsm": 0
+      },
+      "comparisons": {
+        "routed_nfsm": {
+          "rule": "per_case_equivalence",
+          "verdict": "tie",
+          "passed": true,
+          "paired_pp": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "qwen_full": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "qwen_lora": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "official_nfsm": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        }
+      }
+    },
+    {
+      "bucket": "spreadsheet-cells-modular",
+      "family": "periodic",
+      "cases": 20,
+      "exact": {
+        "projected": 20,
+        "routed_nfsm": 20,
+        "qwen_full": 0,
+        "qwen_lora": 0,
+        "official_nfsm": 0
+      },
+      "comparisons": {
+        "routed_nfsm": {
+          "rule": "per_case_equivalence",
+          "verdict": "tie",
+          "passed": true,
+          "paired_pp": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "qwen_full": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "qwen_lora": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "official_nfsm": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        }
+      }
+    },
+    {
+      "bucket": "spreadsheet-cells-modular",
+      "family": "r-trivial",
+      "cases": 20,
+      "exact": {
+        "projected": 20,
+        "routed_nfsm": 20,
+        "qwen_full": 0,
+        "qwen_lora": 0,
+        "official_nfsm": 0
+      },
+      "comparisons": {
+        "routed_nfsm": {
+          "rule": "per_case_equivalence",
+          "verdict": "tie",
+          "passed": true,
+          "paired_pp": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "qwen_full": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "qwen_lora": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "official_nfsm": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        }
+      }
+    },
+    {
+      "bucket": "spreadsheet-cells-modular",
+      "family": "solvable",
+      "cases": 20,
+      "exact": {
+        "projected": 20,
+        "routed_nfsm": 20,
+        "qwen_full": 0,
+        "qwen_lora": 0,
+        "official_nfsm": 0
+      },
+      "comparisons": {
+        "routed_nfsm": {
+          "rule": "per_case_equivalence",
+          "verdict": "tie",
+          "passed": true,
+          "paired_pp": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "qwen_full": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "qwen_lora": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "official_nfsm": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        }
+      }
+    },
+    {
+      "bucket": "status-lights",
+      "family": "aperiodic",
+      "cases": 20,
+      "exact": {
+        "projected": 20,
+        "routed_nfsm": 20,
+        "qwen_full": 0,
+        "qwen_lora": 0,
+        "official_nfsm": 0
+      },
+      "comparisons": {
+        "routed_nfsm": {
+          "rule": "per_case_equivalence",
+          "verdict": "tie",
+          "passed": true,
+          "paired_pp": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "qwen_full": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "qwen_lora": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "official_nfsm": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        }
+      }
+    },
+    {
+      "bucket": "status-lights",
+      "family": "periodic",
+      "cases": 20,
+      "exact": {
+        "projected": 20,
+        "routed_nfsm": 20,
+        "qwen_full": 0,
+        "qwen_lora": 0,
+        "official_nfsm": 0
+      },
+      "comparisons": {
+        "routed_nfsm": {
+          "rule": "per_case_equivalence",
+          "verdict": "tie",
+          "passed": true,
+          "paired_pp": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "qwen_full": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "qwen_lora": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "official_nfsm": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        }
+      }
+    },
+    {
+      "bucket": "status-lights",
+      "family": "r-trivial",
+      "cases": 20,
+      "exact": {
+        "projected": 20,
+        "routed_nfsm": 20,
+        "qwen_full": 0,
+        "qwen_lora": 0,
+        "official_nfsm": 0
+      },
+      "comparisons": {
+        "routed_nfsm": {
+          "rule": "per_case_equivalence",
+          "verdict": "tie",
+          "passed": true,
+          "paired_pp": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "qwen_full": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "qwen_lora": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        },
+        "official_nfsm": {
+          "rule": "strict_paired_superiority",
+          "verdict": "win",
+          "passed": true,
+          "paired_pp": [
+            100.0,
+            100.0,
+            100.0
+          ]
+        }
+      }
+    }
+  ]
+}

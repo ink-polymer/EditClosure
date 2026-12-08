@@ -1,0 +1,29 @@
+{
+  "arithmetic": "Python fractions, exact",
+  "seed": 20261124,
+  "checks": {
+    "replacement_readouts": 5696,
+    "critical_thresholds": 1120,
+    "arbitrary_channel_triplets": 360,
+    "sparse_channel_oracles": 360,
+    "independent_budget_oracles": 96,
+    "discounted_error_steps": 750,
+    "overwrite_closure_and_recency": 150,
+    "calibration_and_regret_oracles": 256
+  },
+  "counterexamples": {
+    "correlated_slots": {
+      "fixed": "3/4",
+      "adaptive": "1"
+    },
+    "noisy_recency": {
+      "older_truthful": "1",
+      "newer_noise_only": "1/2"
+    },
+    "noise_plateau_threshold": "1/2"
+  },
+  "sha256": {
+    "verify.py": "69300738dfcd11e47a56e5b05a2bff7f88a5c6fce43ec75a20866a74d09581fc",
+    "noisy_value.py": "33740a2322430f127bc57627f42d44c1dbe525629fc276f76a9d3a377a08a91f"
+  }
+}

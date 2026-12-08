@@ -1,0 +1,1058 @@
+{
+  "lock": "e5cdbd9bf259cf28761f9f7c7bf2365cbed32fddc73b2fee05a0b9e5a38acca0",
+  "outputs": "80d93669c3e449c33b10f08d08f900a8015deea5bd65786113bb1616654db7ce",
+  "groups": {
+    "no_overwrite/can_share": {
+      "case_count": 256,
+      "audit": {
+        "truthful": {
+          "branches": 768,
+          "all_address_modes_compatible": 406,
+          "relaxed_infeasible": 32,
+          "repaired_strictly_suboptimal": 7,
+          "alias_score_discrepancy_sum": 0.07228343428211359
+        },
+        "iid25": {
+          "branches": 768,
+          "all_address_modes_compatible": 337,
+          "relaxed_infeasible": 58,
+          "repaired_strictly_suboptimal": 11,
+          "alias_score_discrepancy_sum": 0.32915593180957275
+        }
+      },
+      "scores_pct": {
+        "truthful": {
+          "closed": {
+            "five_slot_exact": 20.904025428402043,
+            "copy_source_type": 57.257625574384875,
+            "copy_exact_address": 57.257625574384875,
+            "infeasible": 0.0
+          },
+          "address_matching": {
+            "five_slot_exact": 20.54360138397356,
+            "copy_source_type": 57.29258459998442,
+            "copy_exact_address": 57.29258459998442,
+            "infeasible": 3.253076786900952
+          },
+          "matching_value_repair": {
+            "five_slot_exact": 20.92623841992492,
+            "copy_source_type": 57.29258459998442,
+            "copy_exact_address": 57.29258459998442,
+            "infeasible": 0.0
+          }
+        },
+        "iid25": {
+          "closed": {
+            "five_slot_exact": 17.933365142793985,
+            "copy_source_type": 57.53006531936862,
+            "copy_exact_address": 57.53006531936862,
+            "infeasible": 0.0
+          },
+          "address_matching": {
+            "five_slot_exact": 17.463330200581314,
+            "copy_source_type": 57.55947118160212,
+            "copy_exact_address": 57.55947118160212,
+            "infeasible": 5.324751624632069
+          },
+          "matching_value_repair": {
+            "five_slot_exact": 17.93233949480201,
+            "copy_source_type": 57.55947118160212,
+            "copy_exact_address": 57.55947118160212,
+            "infeasible": 0.0
+          }
+        }
+      },
+      "closed_minus_control_pp": {
+        "truthful": {
+          "address_matching": {
+            "five_slot_exact": [
+              0.3604240444284833,
+              0.027250312326812177,
+              0.9785164219533025
+            ],
+            "copy_source_type": [
+              -0.034959025599548124,
+              -0.1708964954535701,
+              0.00579106936793273
+            ],
+            "copy_exact_address": [
+              -0.034959025599548124,
+              -0.1708964954535701,
+              0.00579106936793273
+            ],
+            "infeasible": [
+              -3.253076786900951,
+              -7.797014373205666,
+              -0.5081208191834289
+            ]
+          },
+          "matching_value_repair": {
+            "five_slot_exact": [
+              -0.022212991522878853,
+              -0.10805989373726277,
+              0.007859770287059108
+            ],
+            "copy_source_type": [
+              -0.034959025599548124,
+              -0.1708964954535701,
+              0.00579106936793273
+            ],
+            "copy_exact_address": [
+              -0.034959025599548124,
+              -0.1708964954535701,
+              0.00579106936793273
+            ],
+            "infeasible": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "iid25": {
+          "address_matching": {
+            "five_slot_exact": [
+              0.4700349422126745,
+              0.1322147754686945,
+              1.013962489629784
+            ],
+            "copy_source_type": [
+              -0.029405862233505914,
+              -0.0976699524296145,
+              0.011212450782487863
+            ],
+            "copy_exact_address": [
+              -0.029405862233505914,
+              -0.0976699524296145,
+              0.011212450782487863
+            ],
+            "infeasible": [
+              -5.324751624632067,
+              -10.327050607859292,
+              -1.7785206817587915
+            ]
+          },
+          "matching_value_repair": {
+            "five_slot_exact": [
+              0.001025647991973442,
+              -0.08825453701796653,
+              0.08181612513506024
+            ],
+            "copy_source_type": [
+              -0.029405862233505914,
+              -0.0976699524296145,
+              0.011212450782487863
+            ],
+            "copy_exact_address": [
+              -0.029405862233505914,
+              -0.0976699524296145,
+              0.011212450782487863
+            ],
+            "infeasible": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "no_overwrite/distinct_endpoints": {
+      "case_count": 256,
+      "audit": {
+        "truthful": {
+          "branches": 768,
+          "all_address_modes_compatible": 320,
+          "relaxed_infeasible": 67,
+          "repaired_strictly_suboptimal": 10,
+          "alias_score_discrepancy_sum": 0.30058723922540315
+        },
+        "iid25": {
+          "branches": 768,
+          "all_address_modes_compatible": 257,
+          "relaxed_infeasible": 88,
+          "repaired_strictly_suboptimal": 13,
+          "alias_score_discrepancy_sum": 0.5195687640916807
+        }
+      },
+      "scores_pct": {
+        "truthful": {
+          "closed": {
+            "five_slot_exact": 23.785121590540697,
+            "copy_source_type": 61.22946524300355,
+            "copy_exact_address": 61.22946524300355,
+            "infeasible": 0.0
+          },
+          "address_matching": {
+            "five_slot_exact": 22.63578370850269,
+            "copy_source_type": 61.319135198215214,
+            "copy_exact_address": 61.319135198215214,
+            "infeasible": 8.976254817031727
+          },
+          "matching_value_repair": {
+            "five_slot_exact": 23.791182700065093,
+            "copy_source_type": 61.319135198215214,
+            "copy_exact_address": 61.319135198215214,
+            "infeasible": 0.0
+          }
+        },
+        "iid25": {
+          "closed": {
+            "five_slot_exact": 20.44522271838597,
+            "copy_source_type": 60.97658315100878,
+            "copy_exact_address": 60.97658315100878,
+            "infeasible": 0.0
+          },
+          "address_matching": {
+            "five_slot_exact": 19.269348456862975,
+            "copy_source_type": 61.086163662590224,
+            "copy_exact_address": 61.086163662590224,
+            "infeasible": 10.612408380854815
+          },
+          "matching_value_repair": {
+            "five_slot_exact": 20.463199951362483,
+            "copy_source_type": 61.086163662590224,
+            "copy_exact_address": 61.086163662590224,
+            "infeasible": 0.0
+          }
+        }
+      },
+      "closed_minus_control_pp": {
+        "truthful": {
+          "address_matching": {
+            "five_slot_exact": [
+              1.1493378820380131,
+              0.3526472895981942,
+              2.2134708042194977
+            ],
+            "copy_source_type": [
+              -0.08966995521165379,
+              -0.3046830335913344,
+              0.004596426290884254
+            ],
+            "copy_exact_address": [
+              -0.08966995521165379,
+              -0.3046830335913344,
+              0.004596426290884254
+            ],
+            "infeasible": [
+              -8.976254817031728,
+              -15.91666757588637,
+              -3.1421819952313608
+            ]
+          },
+          "matching_value_repair": {
+            "five_slot_exact": [
+              -0.006061109524396503,
+              -0.17125043590145553,
+              0.06909367647772581
+            ],
+            "copy_source_type": [
+              -0.08966995521165379,
+              -0.3046830335913344,
+              0.004596426290884254
+            ],
+            "copy_exact_address": [
+              -0.08966995521165379,
+              -0.3046830335913344,
+              0.004596426290884254
+            ],
+            "infeasible": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "iid25": {
+          "address_matching": {
+            "five_slot_exact": [
+              1.175874261522994,
+              0.4505047483474837,
+              2.136400711711578
+            ],
+            "copy_source_type": [
+              -0.1095805115814338,
+              -0.34960019940986264,
+              0.00825656825572792
+            ],
+            "copy_exact_address": [
+              -0.1095805115814338,
+              -0.34960019940986264,
+              0.00825656825572792
+            ],
+            "infeasible": [
+              -10.612408380854815,
+              -18.11233450615568,
+              -4.548768425204274
+            ]
+          },
+          "matching_value_repair": {
+            "five_slot_exact": [
+              -0.01797723297651156,
+              -0.17769961531870782,
+              0.07142425275867759
+            ],
+            "copy_source_type": [
+              -0.1095805115814338,
+              -0.34960019940986264,
+              0.00825656825572792
+            ],
+            "copy_exact_address": [
+              -0.1095805115814338,
+              -0.34960019940986264,
+              0.00825656825572792
+            ],
+            "infeasible": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "same_value_overwrite/can_share": {
+      "case_count": 256,
+      "audit": {
+        "truthful": {
+          "branches": 768,
+          "all_address_modes_compatible": 365,
+          "relaxed_infeasible": 25,
+          "repaired_strictly_suboptimal": 6,
+          "alias_score_discrepancy_sum": 0.07636274345036959
+        },
+        "iid25": {
+          "branches": 768,
+          "all_address_modes_compatible": 254,
+          "relaxed_infeasible": 53,
+          "repaired_strictly_suboptimal": 13,
+          "alias_score_discrepancy_sum": 0.44523374312290254
+        }
+      },
+      "scores_pct": {
+        "truthful": {
+          "closed": {
+            "five_slot_exact": 21.428371502292805,
+            "copy_source_type": 60.08321260914893,
+            "copy_exact_address": 51.053341433765894,
+            "infeasible": 0.0
+          },
+          "address_matching": {
+            "five_slot_exact": 20.963450736914798,
+            "copy_source_type": 60.1077217623962,
+            "copy_exact_address": 51.087840780979974,
+            "infeasible": 3.294539766518588
+          },
+          "matching_value_repair": {
+            "five_slot_exact": 21.42754251486994,
+            "copy_source_type": 60.1077217623962,
+            "copy_exact_address": 51.087840780979974,
+            "infeasible": 0.0
+          }
+        },
+        "iid25": {
+          "closed": {
+            "five_slot_exact": 18.40835534749399,
+            "copy_source_type": 59.380378133230984,
+            "copy_exact_address": 50.61938014812277,
+            "infeasible": 0.0
+          },
+          "address_matching": {
+            "five_slot_exact": 17.908316361547342,
+            "copy_source_type": 59.40163257484944,
+            "copy_exact_address": 50.656141329367465,
+            "infeasible": 4.919979402817406
+          },
+          "matching_value_repair": {
+            "five_slot_exact": 18.417153276902816,
+            "copy_source_type": 59.40163257484944,
+            "copy_exact_address": 50.656141329367465,
+            "infeasible": 0.0
+          }
+        }
+      },
+      "closed_minus_control_pp": {
+        "truthful": {
+          "address_matching": {
+            "five_slot_exact": [
+              0.46492076537800103,
+              0.020350880420014723,
+              1.3185808034717792
+            ],
+            "copy_source_type": [
+              -0.02450915324728525,
+              -0.09838517798934458,
+              0.0
+            ],
+            "copy_exact_address": [
+              -0.034499347214089496,
+              -0.12216303222120298,
+              0.0
+            ],
+            "infeasible": [
+              -3.294539766518588,
+              -7.962826200769012,
+              -0.24081829128348858
+            ]
+          },
+          "matching_value_repair": {
+            "five_slot_exact": [
+              0.0008289874228652582,
+              -0.08629056869953487,
+              0.10666911466888294
+            ],
+            "copy_source_type": [
+              -0.02450915324728525,
+              -0.09838517798934458,
+              0.0
+            ],
+            "copy_exact_address": [
+              -0.034499347214089496,
+              -0.12216303222120298,
+              0.0
+            ],
+            "infeasible": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "iid25": {
+          "address_matching": {
+            "five_slot_exact": [
+              0.5000389859466586,
+              0.10416467945691392,
+              1.2780212892645444
+            ],
+            "copy_source_type": [
+              -0.021254441618455258,
+              -0.0844873092660488,
+              0.02455882879147327
+            ],
+            "copy_exact_address": [
+              -0.036761181244697703,
+              -0.10874162739115575,
+              0.005939859828620076
+            ],
+            "infeasible": [
+              -4.919979402817407,
+              -9.611907232835952,
+              -1.5142515682171427
+            ]
+          },
+          "matching_value_repair": {
+            "five_slot_exact": [
+              -0.00879792940882776,
+              -0.1130303591310003,
+              0.05019207523081664
+            ],
+            "copy_source_type": [
+              -0.021254441618455258,
+              -0.0844873092660488,
+              0.02455882879147327
+            ],
+            "copy_exact_address": [
+              -0.036761181244697703,
+              -0.10874162739115575,
+              0.005939859828620076
+            ],
+            "infeasible": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "same_value_overwrite/distinct_endpoints": {
+      "case_count": 256,
+      "audit": {
+        "truthful": {
+          "branches": 768,
+          "all_address_modes_compatible": 303,
+          "relaxed_infeasible": 17,
+          "repaired_strictly_suboptimal": 4,
+          "alias_score_discrepancy_sum": 0.22102178957036184
+        },
+        "iid25": {
+          "branches": 768,
+          "all_address_modes_compatible": 223,
+          "relaxed_infeasible": 45,
+          "repaired_strictly_suboptimal": 13,
+          "alias_score_discrepancy_sum": 0.3882947136931146
+        }
+      },
+      "scores_pct": {
+        "truthful": {
+          "closed": {
+            "five_slot_exact": 22.37494342944037,
+            "copy_source_type": 61.409142120559935,
+            "copy_exact_address": 52.624842064393484,
+            "infeasible": 0.0
+          },
+          "address_matching": {
+            "five_slot_exact": 22.019165916751827,
+            "copy_source_type": 61.42865507939194,
+            "copy_exact_address": 52.665505919037614,
+            "infeasible": 2.380432595738426
+          },
+          "matching_value_repair": {
+            "five_slot_exact": 22.382461583050095,
+            "copy_source_type": 61.42865507939194,
+            "copy_exact_address": 52.665505919037614,
+            "infeasible": 0.0
+          }
+        },
+        "iid25": {
+          "closed": {
+            "five_slot_exact": 19.165879922346637,
+            "copy_source_type": 60.63646986546406,
+            "copy_exact_address": 52.105646339299646,
+            "infeasible": 0.0
+          },
+          "address_matching": {
+            "five_slot_exact": 18.707032422925373,
+            "copy_source_type": 60.65877081361312,
+            "copy_exact_address": 52.19030992278706,
+            "infeasible": 4.072110663434128
+          },
+          "matching_value_repair": {
+            "five_slot_exact": 19.134151769925893,
+            "copy_source_type": 60.65877081361312,
+            "copy_exact_address": 52.19030992278706,
+            "infeasible": 0.0
+          }
+        }
+      },
+      "closed_minus_control_pp": {
+        "truthful": {
+          "address_matching": {
+            "five_slot_exact": [
+              0.3557775126885372,
+              0.006422546847677189,
+              1.1987150446760766
+            ],
+            "copy_source_type": [
+              -0.01951295883198397,
+              -0.11078801145302088,
+              0.007028011446951615
+            ],
+            "copy_exact_address": [
+              -0.04066385464413856,
+              -0.22999691579680764,
+              0.0
+            ],
+            "infeasible": [
+              -2.380432595738426,
+              -6.4748238104232145,
+              -0.09884590655749119
+            ]
+          },
+          "matching_value_repair": {
+            "five_slot_exact": [
+              -0.007518153609726661,
+              -0.1390513933618189,
+              0.07979836149689301
+            ],
+            "copy_source_type": [
+              -0.01951295883198397,
+              -0.11078801145302088,
+              0.007028011446951615
+            ],
+            "copy_exact_address": [
+              -0.04066385464413856,
+              -0.22999691579680764,
+              0.0
+            ],
+            "infeasible": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "iid25": {
+          "address_matching": {
+            "five_slot_exact": [
+              0.45884749942126835,
+              0.07305871393660758,
+              1.3203306952071225
+            ],
+            "copy_source_type": [
+              -0.022300948149041776,
+              -0.20156049860946337,
+              0.11531617178398697
+            ],
+            "copy_exact_address": [
+              -0.0846635834874107,
+              -0.36813144568255907,
+              0.0373706301776782
+            ],
+            "infeasible": [
+              -4.072110663434128,
+              -8.686765364250695,
+              -1.0445054489407866
+            ]
+          },
+          "matching_value_repair": {
+            "five_slot_exact": [
+              0.03172815242073947,
+              -0.02065439441777082,
+              0.12312124655433648
+            ],
+            "copy_source_type": [
+              -0.022300948149041776,
+              -0.20156049860946337,
+              0.11531617178398697
+            ],
+            "copy_exact_address": [
+              -0.0846635834874107,
+              -0.36813144568255907,
+              0.0373706301776782
+            ],
+            "infeasible": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "different_value_overwrite/can_share": {
+      "case_count": 256,
+      "audit": {
+        "truthful": {
+          "branches": 768,
+          "all_address_modes_compatible": 250,
+          "relaxed_infeasible": 32,
+          "repaired_strictly_suboptimal": 8,
+          "alias_score_discrepancy_sum": 0.2262907666643937
+        },
+        "iid25": {
+          "branches": 768,
+          "all_address_modes_compatible": 209,
+          "relaxed_infeasible": 57,
+          "repaired_strictly_suboptimal": 16,
+          "alias_score_discrepancy_sum": 0.643276453004868
+        }
+      },
+      "scores_pct": {
+        "truthful": {
+          "closed": {
+            "five_slot_exact": 11.996524610829486,
+            "copy_source_type": 59.972962509686475,
+            "copy_exact_address": 50.46987155978192,
+            "infeasible": 0.0
+          },
+          "address_matching": {
+            "five_slot_exact": 11.808331217256901,
+            "copy_source_type": 59.9808403510147,
+            "copy_exact_address": 50.502661265984884,
+            "infeasible": 3.749220428435173
+          },
+          "matching_value_repair": {
+            "five_slot_exact": 11.995290873231047,
+            "copy_source_type": 59.9808403510147,
+            "copy_exact_address": 50.502661265984884,
+            "infeasible": 0.0
+          }
+        },
+        "iid25": {
+          "closed": {
+            "five_slot_exact": 10.885786699986728,
+            "copy_source_type": 59.37466991846018,
+            "copy_exact_address": 50.2143137923648,
+            "infeasible": 0.0
+          },
+          "address_matching": {
+            "five_slot_exact": 10.635324775296361,
+            "copy_source_type": 59.411865857624115,
+            "copy_exact_address": 50.26339216440429,
+            "infeasible": 6.072447604836325
+          },
+          "matching_value_repair": {
+            "five_slot_exact": 10.883143220519006,
+            "copy_source_type": 59.411865857624115,
+            "copy_exact_address": 50.26339216440429,
+            "infeasible": 0.0
+          }
+        }
+      },
+      "closed_minus_control_pp": {
+        "truthful": {
+          "address_matching": {
+            "five_slot_exact": [
+              0.18819339357258372,
+              0.02823581049267585,
+              0.44124677864812833
+            ],
+            "copy_source_type": [
+              -0.00787784132821642,
+              -0.0889423102808276,
+              0.08759511832261367
+            ],
+            "copy_exact_address": [
+              -0.03278970620297021,
+              -0.22698356806732395,
+              0.08376159609571171
+            ],
+            "infeasible": [
+              -3.7492204284351742,
+              -7.789419757430503,
+              -0.984684381831673
+            ]
+          },
+          "matching_value_repair": {
+            "five_slot_exact": [
+              0.001233737598438896,
+              -0.07797143933881451,
+              0.0827974839687319
+            ],
+            "copy_source_type": [
+              -0.00787784132821642,
+              -0.0889423102808276,
+              0.08759511832261367
+            ],
+            "copy_exact_address": [
+              -0.03278970620297021,
+              -0.22698356806732395,
+              0.08376159609571171
+            ],
+            "infeasible": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "iid25": {
+          "address_matching": {
+            "five_slot_exact": [
+              0.2504619246903703,
+              0.038729379206619105,
+              0.5735888362189869
+            ],
+            "copy_source_type": [
+              -0.03719593916394527,
+              -0.2536707650164939,
+              0.10469577822646048
+            ],
+            "copy_exact_address": [
+              -0.04907837203949936,
+              -0.2024454762190346,
+              0.06828758566499457
+            ],
+            "infeasible": [
+              -6.0724476048363245,
+              -11.152818515269644,
+              -2.327208364297939
+            ]
+          },
+          "matching_value_repair": {
+            "five_slot_exact": [
+              0.002643479467719039,
+              -0.051608893842971536,
+              0.08135566922535535
+            ],
+            "copy_source_type": [
+              -0.03719593916394527,
+              -0.2536707650164939,
+              0.10469577822646048
+            ],
+            "copy_exact_address": [
+              -0.04907837203949936,
+              -0.2024454762190346,
+              0.06828758566499457
+            ],
+            "infeasible": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "different_value_overwrite/distinct_endpoints": {
+      "case_count": 256,
+      "audit": {
+        "truthful": {
+          "branches": 768,
+          "all_address_modes_compatible": 198,
+          "relaxed_infeasible": 50,
+          "repaired_strictly_suboptimal": 8,
+          "alias_score_discrepancy_sum": 0.4801838848398315
+        },
+        "iid25": {
+          "branches": 768,
+          "all_address_modes_compatible": 161,
+          "relaxed_infeasible": 72,
+          "repaired_strictly_suboptimal": 17,
+          "alias_score_discrepancy_sum": 0.5542834045825257
+        }
+      },
+      "scores_pct": {
+        "truthful": {
+          "closed": {
+            "five_slot_exact": 12.823854831234224,
+            "copy_source_type": 60.04827359826215,
+            "copy_exact_address": 51.00464321165625,
+            "infeasible": 0.0
+          },
+          "address_matching": {
+            "five_slot_exact": 12.260713104629144,
+            "copy_source_type": 60.09665619528484,
+            "copy_exact_address": 51.026373235294656,
+            "infeasible": 6.2956666387021905
+          },
+          "matching_value_repair": {
+            "five_slot_exact": 12.791290403863373,
+            "copy_source_type": 60.09665619528484,
+            "copy_exact_address": 51.026373235294656,
+            "infeasible": 0.0
+          }
+        },
+        "iid25": {
+          "closed": {
+            "five_slot_exact": 11.488188622400203,
+            "copy_source_type": 59.41169874964657,
+            "copy_exact_address": 50.608212489892345,
+            "infeasible": 0.0
+          },
+          "address_matching": {
+            "five_slot_exact": 10.934609101641094,
+            "copy_source_type": 59.47203083400715,
+            "copy_exact_address": 50.64188826134125,
+            "infeasible": 8.089294368561575
+          },
+          "matching_value_repair": {
+            "five_slot_exact": 11.484521615691333,
+            "copy_source_type": 59.47203083400715,
+            "copy_exact_address": 50.64188826134125,
+            "infeasible": 0.0
+          }
+        }
+      },
+      "closed_minus_control_pp": {
+        "truthful": {
+          "address_matching": {
+            "five_slot_exact": [
+              0.5631417266050739,
+              0.13809294687075643,
+              1.1288352619242221
+            ],
+            "copy_source_type": [
+              -0.048382597022696566,
+              -0.2169189743467817,
+              0.005740761915701601
+            ],
+            "copy_exact_address": [
+              -0.021730023638414878,
+              -0.12225424476252414,
+              0.0640558127724035
+            ],
+            "infeasible": [
+              -6.295666638702191,
+              -12.084723015455664,
+              -1.7697240097077735
+            ]
+          },
+          "matching_value_repair": {
+            "five_slot_exact": [
+              0.03256442737084812,
+              -0.03613252615581578,
+              0.15582340682937462
+            ],
+            "copy_source_type": [
+              -0.048382597022696566,
+              -0.2169189743467817,
+              0.005740761915701601
+            ],
+            "copy_exact_address": [
+              -0.021730023638414878,
+              -0.12225424476252414,
+              0.0640558127724035
+            ],
+            "infeasible": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "iid25": {
+          "address_matching": {
+            "five_slot_exact": [
+              0.5535795207591042,
+              0.1631688234089134,
+              1.0708021876699831
+            ],
+            "copy_source_type": [
+              -0.060332084360569874,
+              -0.22704517649775133,
+              0.04960317889602146
+            ],
+            "copy_exact_address": [
+              -0.03367577144891764,
+              -0.16299639608489874,
+              0.06761736701186782
+            ],
+            "infeasible": [
+              -8.089294368561573,
+              -14.396319844923498,
+              -3.2473137360528685
+            ]
+          },
+          "matching_value_repair": {
+            "five_slot_exact": [
+              0.0036670067088706163,
+              -0.03832128253893796,
+              0.07385018521211496
+            ],
+            "copy_source_type": [
+              -0.060332084360569874,
+              -0.22704517649775133,
+              0.04960317889602146
+            ],
+            "copy_exact_address": [
+              -0.03367577144891764,
+              -0.16299639608489874,
+              0.06761736701186782
+            ],
+            "infeasible": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    }
+  },
+  "matcher_exact_cost": [
+    {
+      "endpoint_rows": 2,
+      "addresses": 5,
+      "matched_objectives": 7,
+      "matched_complete_plans": 7,
+      "timing_ms": {
+        "closed": [
+          0.04712492227554321,
+          0.033250078558921814,
+          0.03008311614394188,
+          0.027833040803670883,
+          0.03254227340221405,
+          0.02720765769481659,
+          0.027624890208244324
+        ],
+        "generic_milp": [
+          1.655791886150837,
+          1.2429160997271538,
+          1.0594171471893787,
+          0.9820419363677502,
+          0.9708330035209656,
+          0.9103328920900822,
+          0.9268340654671192
+        ]
+      },
+      "median_ms": {
+        "closed": 0.03008311614394188,
+        "generic_milp": 0.9820419363677502
+      }
+    },
+    {
+      "endpoint_rows": 4,
+      "addresses": 5,
+      "matched_objectives": 7,
+      "matched_complete_plans": 7,
+      "timing_ms": {
+        "closed": [
+          0.05012517794966698,
+          0.05366699770092964,
+          0.03550015389919281,
+          0.03862474113702774,
+          0.04829093813896179,
+          0.04566693678498268,
+          0.04224991425871849
+        ],
+        "generic_milp": [
+          2.5649997405707836,
+          2.3517501540482044,
+          1.4334172010421753,
+          1.3580420054495335,
+          1.3959999196231365,
+          1.374583225697279,
+          1.4082500711083412
+        ]
+      },
+      "median_ms": {
+        "closed": 0.04566693678498268,
+        "generic_milp": 1.4082500711083412
+      }
+    },
+    {
+      "endpoint_rows": 6,
+      "addresses": 5,
+      "matched_objectives": 7,
+      "matched_complete_plans": 7,
+      "timing_ms": {
+        "closed": [
+          0.08312519639730453,
+          0.08295802399516106,
+          0.1027924008667469,
+          0.3486662171781063,
+          0.05924981087446213,
+          0.05262484773993492,
+          0.042084138840436935
+        ],
+        "generic_milp": [
+          2.428125124424696,
+          2.2849589586257935,
+          2.060290891677141,
+          1.9462076015770435,
+          2.0609996281564236,
+          1.984999980777502,
+          1.9096657633781433
+        ]
+      },
+      "median_ms": {
+        "closed": 0.08295802399516106,
+        "generic_milp": 2.060290891677141
+      }
+    },
+    {
+      "endpoint_rows": 8,
+      "addresses": 5,
+      "matched_objectives": 7,
+      "matched_complete_plans": 7,
+      "timing_ms": {
+        "closed": [
+          0.07954100146889687,
+          0.29954081401228905,
+          0.1500002108514309,
+          0.08787494152784348,
+          0.17204228788614273,
+          0.4437500610947609,
+          0.06770901381969452
+        ],
+        "generic_milp": [
+          2.8582080267369747,
+          2.845624927431345,
+          2.7096671983599663,
+          2.7051251381635666,
+          4.311583004891872,
+          2.7533331885933876,
+          2.603915985673666
+        ]
+      },
+      "median_ms": {
+        "closed": 0.1500002108514309,
+        "generic_milp": 2.7533331885933876
+      }
+    }
+  ]
+}

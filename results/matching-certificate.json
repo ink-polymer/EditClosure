@@ -1,0 +1,145 @@
+{
+  "lock": "58d74032fd8773af1c61b99bfdd3d1bd4e83870444ddf1f253a87c8f92c4fb1f",
+  "branches": "8dde1c566fbb3090df169c3db9fa47702aa4d8d5d4dc260da0467a101f36ca2b",
+  "groups": {
+    "no_overwrite/can_share": {
+      "truthful": {
+        "direct": 736,
+        "responses": 768,
+        "address_wide_certificate": 406,
+        "additional_certificate": 330,
+        "repair_already_optimal": 761,
+        "fallback": 32
+      },
+      "iid25": {
+        "direct": 710,
+        "responses": 768,
+        "address_wide_certificate": 337,
+        "additional_certificate": 373,
+        "repair_already_optimal": 757,
+        "fallback": 58
+      }
+    },
+    "no_overwrite/distinct_endpoints": {
+      "truthful": {
+        "direct": 701,
+        "responses": 768,
+        "address_wide_certificate": 320,
+        "additional_certificate": 381,
+        "repair_already_optimal": 758,
+        "fallback": 67
+      },
+      "iid25": {
+        "direct": 680,
+        "responses": 768,
+        "address_wide_certificate": 257,
+        "additional_certificate": 423,
+        "repair_already_optimal": 755,
+        "fallback": 88
+      }
+    },
+    "same_value_overwrite/can_share": {
+      "truthful": {
+        "direct": 743,
+        "responses": 768,
+        "address_wide_certificate": 365,
+        "additional_certificate": 378,
+        "repair_already_optimal": 762,
+        "fallback": 25
+      },
+      "iid25": {
+        "direct": 715,
+        "responses": 768,
+        "address_wide_certificate": 254,
+        "additional_certificate": 461,
+        "repair_already_optimal": 755,
+        "fallback": 53
+      }
+    },
+    "same_value_overwrite/distinct_endpoints": {
+      "truthful": {
+        "direct": 751,
+        "responses": 768,
+        "address_wide_certificate": 303,
+        "additional_certificate": 448,
+        "repair_already_optimal": 764,
+        "fallback": 17
+      },
+      "iid25": {
+        "direct": 723,
+        "responses": 768,
+        "address_wide_certificate": 223,
+        "additional_certificate": 500,
+        "repair_already_optimal": 755,
+        "fallback": 45
+      }
+    },
+    "different_value_overwrite/can_share": {
+      "truthful": {
+        "direct": 736,
+        "responses": 768,
+        "address_wide_certificate": 250,
+        "additional_certificate": 486,
+        "repair_already_optimal": 760,
+        "fallback": 32
+      },
+      "iid25": {
+        "direct": 711,
+        "responses": 768,
+        "address_wide_certificate": 209,
+        "additional_certificate": 502,
+        "repair_already_optimal": 752,
+        "fallback": 57
+      }
+    },
+    "different_value_overwrite/distinct_endpoints": {
+      "truthful": {
+        "direct": 718,
+        "responses": 768,
+        "address_wide_certificate": 198,
+        "additional_certificate": 520,
+        "repair_already_optimal": 760,
+        "fallback": 50
+      },
+      "iid25": {
+        "direct": 696,
+        "responses": 768,
+        "address_wide_certificate": 161,
+        "additional_certificate": 535,
+        "repair_already_optimal": 751,
+        "fallback": 72
+      }
+    }
+  },
+  "timing": {
+    "median_ms": {
+      "closed": 161.330667,
+      "certified": 52.1145
+    },
+    "closed_over_certified": 3.0956963417091212,
+    "rounds_ns": {
+      "closed": [
+        161516792,
+        161330667,
+        160113708,
+        160081000,
+        161790375,
+        161414208,
+        162128375,
+        160008500,
+        159922167
+      ],
+      "certified": [
+        51820417,
+        52114500,
+        52026834,
+        51880625,
+        51728083,
+        52183292,
+        54658500,
+        52934209,
+        52670083
+      ]
+    }
+  }
+}

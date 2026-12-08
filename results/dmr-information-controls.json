@@ -1,0 +1,486 @@
+{
+  "stage": "frozen_post_hoc_read_signal_on_public_dmr",
+  "lock": "412c66a21ef0b36f71e6fae0350198ea7292c31b8831e4dbfb689c6d7b88f46c",
+  "paired_rows": "6b6d5dbaceaa31bbdcefd963c33f7bdc5535773f4be452eeb9bb4873164e3f18",
+  "family": 1194,
+  "panels": {
+    "dev": {
+      "frames": 697,
+      "dialogues": 422,
+      "links": 796,
+      "multiple_eligible_addresses": 180,
+      "terminal_factual_in_report_alphabet": 654,
+      "metrics": {
+        "truthful": {
+          "joint_copy_state": {
+            "candidate_pct": 77.04447632711621,
+            "denominator": 697,
+            "comparisons": {
+              "no_read": {
+                "baseline_pct": 18.077474892395983,
+                "delta_pp": 58.96700143472023,
+                "ci_pp": [
+                  48.56287413012273,
+                  68.67786493999682
+                ],
+                "verdict": "win",
+                "passed": true
+              },
+              "uniform_eligible_address": {
+                "baseline_pct": 73.3142037302726,
+                "delta_pp": 3.7302725968436152,
+                "ci_pp": [
+                  1.266989754574248,
+                  6.664904559896288
+                ],
+                "verdict": "win",
+                "passed": true
+              },
+              "uniform_response_at_terminal_address": {
+                "baseline_pct": 6.152807020812765,
+                "delta_pp": 70.89166930630373,
+                "ci_pp": [
+                  63.02790172340732,
+                  77.95111115629999
+                ],
+                "verdict": "win",
+                "passed": true
+              }
+            }
+          },
+          "source_type": {
+            "candidate_pct": 89.07035175879398,
+            "denominator": 796,
+            "comparisons": {
+              "no_read": {
+                "baseline_pct": 89.07035175879398,
+                "delta_pp": 0.0,
+                "ci_pp": [
+                  0.0,
+                  0.0
+                ],
+                "verdict": "tie",
+                "passed": false
+              },
+              "uniform_eligible_address": {
+                "baseline_pct": 89.07035175879398,
+                "delta_pp": 0.0,
+                "ci_pp": [
+                  0.0,
+                  0.0
+                ],
+                "verdict": "tie",
+                "passed": false
+              },
+              "uniform_response_at_terminal_address": {
+                "baseline_pct": 89.07394113424266,
+                "delta_pp": -0.003589375448671931,
+                "ci_pp": [
+                  -0.025382749090511064,
+                  0.0
+                ],
+                "verdict": "inconclusive",
+                "passed": false
+              }
+            }
+          },
+          "exact_address": {
+            "candidate_pct": 85.42713567839196,
+            "denominator": 796,
+            "comparisons": {
+              "no_read": {
+                "baseline_pct": 85.42713567839196,
+                "delta_pp": 0.0,
+                "ci_pp": [
+                  0.0,
+                  0.0
+                ],
+                "verdict": "tie",
+                "passed": false
+              },
+              "uniform_eligible_address": {
+                "baseline_pct": 85.42713567839196,
+                "delta_pp": 0.0,
+                "ci_pp": [
+                  0.0,
+                  0.0
+                ],
+                "verdict": "tie",
+                "passed": false
+              },
+              "uniform_response_at_terminal_address": {
+                "baseline_pct": 85.43072505384063,
+                "delta_pp": -0.003589375448671931,
+                "ci_pp": [
+                  -0.025382749090511064,
+                  0.0
+                ],
+                "verdict": "inconclusive",
+                "passed": false
+              }
+            }
+          }
+        },
+        "iid25": {
+          "joint_copy_state": {
+            "candidate_pct": 59.32155900054021,
+            "denominator": 697,
+            "comparisons": {
+              "no_read": {
+                "baseline_pct": 18.077474892395983,
+                "delta_pp": 41.24408410814432,
+                "ci_pp": [
+                  32.3935846974258,
+                  49.68150075021941
+                ],
+                "verdict": "win",
+                "passed": true
+              },
+              "uniform_eligible_address": {
+                "baseline_pct": 56.69503777120604,
+                "delta_pp": 2.6265212293343043,
+                "ci_pp": [
+                  0.7289530192310401,
+                  4.892936902893665
+                ],
+                "verdict": "win",
+                "passed": true
+              },
+              "uniform_response_at_terminal_address": {
+                "baseline_pct": 6.152807020812765,
+                "delta_pp": 53.16875197972774,
+                "ci_pp": [
+                  47.27092629255545,
+                  58.46333336722495
+                ],
+                "verdict": "win",
+                "passed": true
+              }
+            }
+          },
+          "source_type": {
+            "candidate_pct": 89.07124910265617,
+            "denominator": 796,
+            "comparisons": {
+              "no_read": {
+                "baseline_pct": 89.07035175879398,
+                "delta_pp": 0.0008973438621679827,
+                "ci_pp": [
+                  0.0,
+                  0.006345687272627574
+                ],
+                "verdict": "inconclusive",
+                "passed": false
+              },
+              "uniform_eligible_address": {
+                "baseline_pct": 89.07080043072506,
+                "delta_pp": 0.00044867193108399136,
+                "ci_pp": [
+                  0.0,
+                  0.003172843636313787
+                ],
+                "verdict": "inconclusive",
+                "passed": false
+              },
+              "uniform_response_at_terminal_address": {
+                "baseline_pct": 89.07394113424266,
+                "delta_pp": -0.0026920315865039484,
+                "ci_pp": [
+                  -0.0190370618178833,
+                  0.0
+                ],
+                "verdict": "inconclusive",
+                "passed": false
+              }
+            }
+          },
+          "exact_address": {
+            "candidate_pct": 85.42803302225416,
+            "denominator": 796,
+            "comparisons": {
+              "no_read": {
+                "baseline_pct": 85.42713567839196,
+                "delta_pp": 0.0008973438621679827,
+                "ci_pp": [
+                  0.0,
+                  0.006345687272627574
+                ],
+                "verdict": "inconclusive",
+                "passed": false
+              },
+              "uniform_eligible_address": {
+                "baseline_pct": 85.42758435032304,
+                "delta_pp": 0.00044867193108399136,
+                "ci_pp": [
+                  0.0,
+                  0.003172843636313787
+                ],
+                "verdict": "inconclusive",
+                "passed": false
+              },
+              "uniform_response_at_terminal_address": {
+                "baseline_pct": 85.43072505384063,
+                "delta_pp": -0.0026920315865039484,
+                "ci_pp": [
+                  -0.0190370618178833,
+                  0.0
+                ],
+                "verdict": "inconclusive",
+                "passed": false
+              }
+            }
+          }
+        }
+      },
+      "clairvoyant_ceiling_pct": {
+        "state_oracle": {
+          "truthful": 77.76183644189383,
+          "iid25": 60.35075116521096
+        },
+        "exact_address_oracle": {
+          "truthful": 85.42713567839196,
+          "iid25": 85.42803302225416
+        }
+      }
+    },
+    "test": {
+      "frames": 912,
+      "dialogues": 545,
+      "links": 1025,
+      "multiple_eligible_addresses": 241,
+      "terminal_factual_in_report_alphabet": 878,
+      "metrics": {
+        "truthful": {
+          "joint_copy_state": {
+            "candidate_pct": 79.60526315789474,
+            "denominator": 912,
+            "comparisons": {
+              "no_read": {
+                "baseline_pct": 22.25877192982456,
+                "delta_pp": 57.34649122807017,
+                "ci_pp": [
+                  47.39780842654903,
+                  66.85529383834076
+                ],
+                "verdict": "win",
+                "passed": true
+              },
+              "uniform_eligible_address": {
+                "baseline_pct": 75.25584795321639,
+                "delta_pp": 4.349415204678364,
+                "ci_pp": [
+                  2.0410866329393746,
+                  7.077901822444786
+                ],
+                "verdict": "win",
+                "passed": true
+              },
+              "uniform_response_at_terminal_address": {
+                "baseline_pct": 7.297566155648932,
+                "delta_pp": 72.30769700224613,
+                "ci_pp": [
+                  65.2698239788599,
+                  78.70361536054395
+                ],
+                "verdict": "win",
+                "passed": true
+              }
+            }
+          },
+          "source_type": {
+            "candidate_pct": 90.92682926829268,
+            "denominator": 1025,
+            "comparisons": {
+              "no_read": {
+                "baseline_pct": 90.92682926829268,
+                "delta_pp": 0.0,
+                "ci_pp": [
+                  0.0,
+                  0.0
+                ],
+                "verdict": "tie",
+                "passed": false
+              },
+              "uniform_eligible_address": {
+                "baseline_pct": 90.92682926829268,
+                "delta_pp": 0.0,
+                "ci_pp": [
+                  0.0,
+                  0.0
+                ],
+                "verdict": "tie",
+                "passed": false
+              },
+              "uniform_response_at_terminal_address": {
+                "baseline_pct": 90.92682926829269,
+                "delta_pp": 0.0,
+                "ci_pp": [
+                  0.0,
+                  0.0
+                ],
+                "verdict": "tie",
+                "passed": false
+              }
+            }
+          },
+          "exact_address": {
+            "candidate_pct": 86.53658536585365,
+            "denominator": 1025,
+            "comparisons": {
+              "no_read": {
+                "baseline_pct": 86.53658536585365,
+                "delta_pp": 0.0,
+                "ci_pp": [
+                  0.0,
+                  0.0
+                ],
+                "verdict": "tie",
+                "passed": false
+              },
+              "uniform_eligible_address": {
+                "baseline_pct": 86.53658536585365,
+                "delta_pp": 0.0,
+                "ci_pp": [
+                  0.0,
+                  0.0
+                ],
+                "verdict": "tie",
+                "passed": false
+              },
+              "uniform_response_at_terminal_address": {
+                "baseline_pct": 86.53658536585367,
+                "delta_pp": 0.0,
+                "ci_pp": [
+                  0.0,
+                  0.0
+                ],
+                "verdict": "tie",
+                "passed": false
+              }
+            }
+          }
+        },
+        "iid25": {
+          "joint_copy_state": {
+            "candidate_pct": 61.52833890733341,
+            "denominator": 912,
+            "comparisons": {
+              "no_read": {
+                "baseline_pct": 22.25877192982456,
+                "delta_pp": 39.26956697750863,
+                "ci_pp": [
+                  30.433397240275944,
+                  47.489957761152134
+                ],
+                "verdict": "win",
+                "passed": true
+              },
+              "uniform_eligible_address": {
+                "baseline_pct": 58.67520532934076,
+                "delta_pp": 2.853133577992598,
+                "ci_pp": [
+                  1.0158520797539865,
+                  5.006235629982088
+                ],
+                "verdict": "win",
+                "passed": true
+              },
+              "uniform_response_at_terminal_address": {
+                "baseline_pct": 7.297566155648932,
+                "delta_pp": 54.23077275168456,
+                "ci_pp": [
+                  48.95236798414489,
+                  59.02771152040784
+                ],
+                "verdict": "win",
+                "passed": true
+              }
+            }
+          },
+          "source_type": {
+            "candidate_pct": 90.92682926829269,
+            "denominator": 1025,
+            "comparisons": {
+              "no_read": {
+                "baseline_pct": 90.92682926829268,
+                "delta_pp": 0.0,
+                "ci_pp": [
+                  0.0,
+                  0.0
+                ],
+                "verdict": "tie",
+                "passed": false
+              },
+              "uniform_eligible_address": {
+                "baseline_pct": 90.92682926829269,
+                "delta_pp": 0.0,
+                "ci_pp": [
+                  0.0,
+                  0.0
+                ],
+                "verdict": "tie",
+                "passed": false
+              },
+              "uniform_response_at_terminal_address": {
+                "baseline_pct": 90.92682926829269,
+                "delta_pp": 0.0,
+                "ci_pp": [
+                  0.0,
+                  0.0
+                ],
+                "verdict": "tie",
+                "passed": false
+              }
+            }
+          },
+          "exact_address": {
+            "candidate_pct": 86.53658536585367,
+            "denominator": 1025,
+            "comparisons": {
+              "no_read": {
+                "baseline_pct": 86.53658536585365,
+                "delta_pp": 0.0,
+                "ci_pp": [
+                  0.0,
+                  0.0
+                ],
+                "verdict": "tie",
+                "passed": false
+              },
+              "uniform_eligible_address": {
+                "baseline_pct": 86.53658536585367,
+                "delta_pp": 0.0,
+                "ci_pp": [
+                  0.0,
+                  0.0
+                ],
+                "verdict": "tie",
+                "passed": false
+              },
+              "uniform_response_at_terminal_address": {
+                "baseline_pct": 86.53658536585367,
+                "delta_pp": 0.0,
+                "ci_pp": [
+                  0.0,
+                  0.0
+                ],
+                "verdict": "tie",
+                "passed": false
+              }
+            }
+          }
+        }
+      },
+      "clairvoyant_ceiling_pct": {
+        "state_oracle": {
+          "truthful": 80.15350877192982,
+          "iid25": 62.80754137779537
+        },
+        "exact_address_oracle": {
+          "truthful": 86.53658536585365,
+          "iid25": 86.53658536585367
+        }
+      }
+    }
+  }
+}

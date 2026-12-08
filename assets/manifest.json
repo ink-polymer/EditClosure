@@ -1,0 +1,90 @@
+{
+  "assets/dag.json.gz": {
+    "sha256": "ea8458a9723ea7ec6b034b9ae1e74b1eb7ad78313deaeec2647a286087565ecb",
+    "origin": "benchmarks/results/edit_closure_blind_intake_20261126/matpool-a100-20261203/dag/confirmation-1/locked/roster.json"
+  },
+  "assets/dmr-paired.json.gz": {
+    "sha256": "2a8a9b242770a4728ca6ca4a28aefcbb2c74730a39a9490aa8dc7e0993d59bf0",
+    "origin": "benchmarks/results/edit_closure_dmr_confirmation_20261207/prediction-scores.json"
+  },
+  "assets/statebench-paired.json.gz": {
+    "sha256": "2f00ec84275b0661c02280e636f056421a439231cbe5f68a59cd62d223c14566",
+    "origin": "benchmarks/results/edit_closure_paper_evidence_20261205/statebench-independent-rescore.json"
+  },
+  "results/statebench.json": {
+    "sha256": "c71f5cfdaf4f02056a1b388926d96e5edb1a741e76f69f24e76fdd5505037470",
+    "origin": "benchmarks/results/edit_closure_paper_evidence_20261205/statebench-independent-rescore.json"
+  },
+  "results/dmr-dev.json": {
+    "sha256": "f01ee99a3fbd113bbd2baa0626cf6b55ca7e80815e14b1ca07beaccf1c472ae3",
+    "origin": "benchmarks/results/edit_closure_dmr_confirmation_20261207/test-replication/primary-with-replication-adjustment.json"
+  },
+  "results/dmr-test.json": {
+    "sha256": "63bac58507089f1f0a759cb55cc10f90bf1ef26b6dc248ab556ca2442ccfa8ff",
+    "origin": "benchmarks/results/edit_closure_dmr_confirmation_20261207/test-replication/scores.json"
+  },
+  "results/gnncoref-linear.json": {
+    "sha256": "5fb9efae0c4d826e3b5690ebd541e402bb548c917814d41e8344f7aedb24a340",
+    "origin": "benchmarks/results/edit_closure_dmr_gnncoref_20261208/scores.json"
+  },
+  "results/gnncoref-bilinear.json": {
+    "sha256": "5ee668be5e6163beebf2507ca3a1f0b04b6b768ecf5215e5b089adc5a9f52688",
+    "origin": "benchmarks/results/edit_closure_dmr_gnncoref_interaction_20261208/comparisons.json"
+  },
+  "results/dmr-information-controls.json": {
+    "sha256": "11fe4c6f4a736e67e4658a88f179a2820041c065fc3d67f6bcf20a3828e4ea0b",
+    "origin": "benchmarks/results/edit_closure_dmr_read_signal_20261207/scores.json"
+  },
+  "results/dmr-post-read-time.json": {
+    "sha256": "a7072fddbf27c1e43e84504c32ab9d5cac22f1216232d72e16a7cfb1084bed1b",
+    "origin": "benchmarks/results/edit_closure_dmr_decode_cost_20261207/times.json"
+  },
+  "results/version-conflicts.json": {
+    "sha256": "e07fea22a5e5cb5e1ffe1bcf6c2d0d54c86c766a1782980d5ef6bdef2a79d988",
+    "origin": "benchmarks/results/edit_closure_version_conflicts_20261207/scores.json"
+  },
+  "results/matching-certificate.json": {
+    "sha256": "093a9e0681bfd203a93d11aef04d38772de30c50c8a1d67bdf3c714e6ecb894c",
+    "origin": "benchmarks/results/edit_closure_matching_certificate_20261207/scores.json"
+  },
+  "results/budget-stress.json": {
+    "sha256": "04d08c2667fa0bd929a8219f7b8a9f730e9c316c0fb07fe84db4c9875ab94192",
+    "origin": "benchmarks/results/edit_closure_budget_stress_20261207/scores.json"
+  },
+  "results/copy-controlled.json": {
+    "sha256": "410872dbdef08e95c362e532e917f49822f6a95a16351218cccd8fdd507db8b3",
+    "origin": "benchmarks/results/edit_closure_paper_completion_20261207/copy-controlled-scores.json"
+  },
+  "results/dag-neural-controls.json": {
+    "sha256": "2b39ff9c3560fbc4a1125bfe399ab80e711095568838ff95cadc760b6962d231",
+    "origin": "benchmarks/results/edit_closure_blind_intake_20261126/matpool-a100-20261203/dag/confirmation-1/independent-final-report.json"
+  },
+  "results/dag-cpu-time.json": {
+    "sha256": "98b3fd6252a5f221fb69f3b28293a1db301cad6dcb2c66eed092d2dc6161aafe",
+    "origin": "benchmarks/results/edit_closure_paper_evidence_20261205/dag-cpu-timing.json"
+  },
+  "results/statebench-raw-cpu-time.json": {
+    "sha256": "1d34ab3564d30e7df45c9f45b1d5bdb4086977b9ad12d288b4334d27ca74c722",
+    "origin": "benchmarks/results/edit_closure_paper_completion_20261207/statebench-raw-cost.json"
+  },
+  "results/bitod-locked-diagnostics.json": {
+    "sha256": "4fd34bf19a4cff9d31f77dfafc41cdb7402245ba10571674be9764e6c2169cba",
+    "origin": "benchmarks/results/edit_closure_icml_confirm_20261206/linux-response-equivalent/bitod-effect-stability-20261207.json"
+  },
+  "results/frames-development.json": {
+    "sha256": "91b157dbf9039aae2f6470083c9a2b662b0e7e1184683ccc1623dc140ff01129",
+    "origin": "benchmarks/results/edit_closure_frames_dev_20261206/original-dev-scores.json"
+  },
+  "results/calibration.json": {
+    "sha256": "574e996dfc7656b87c4527d87a799bbad5c17d7e08b0ef33dbc5d1e740c0818b",
+    "origin": "benchmarks/results/edit_closure_paper_evidence_20261205/calibration-bounds-rescore.json"
+  },
+  "results/theory-exact.json": {
+    "sha256": "bfc9b7da91596e364c3587f2901880f99cac5080d7efe648566c04288a53cfc6",
+    "origin": "benchmarks/results/edit_closure_paper_evidence_20261205/theory-exact-rescore.json"
+  },
+  "results/paper-tables.json": {
+    "sha256": "359f588752b861964a92aaf248d5d12b4b9128e3af1e1fee76eb4f4b4fa91aca",
+    "origin": "EditClosure paper, main-table snapshot"
+  }
+}

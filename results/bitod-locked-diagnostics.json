@@ -1,0 +1,146 @@
+{
+  "kind": "post-hoc fixed-policy sensitivity and dialogue deletion",
+  "fitting_or_policy_selection": false,
+  "frames": 349,
+  "dialogues": 193,
+  "source_sha256": {
+    "policy": "178437e7238f70fc7a94e62f9bece8d32da4b89faea8623c67d656d38fea218f",
+    "receipt": "b9c3167775c2f5ce97f10afcabfc269ed4232601711fe4f6f0ef88b028534239",
+    "predictions": "5301b2ee1c5a95d28b566de70c2282b9434d82a569fb5dfaa39aa05b48bf24a2",
+    "report": "c767c8a68a6725bb4b1a5bba9fed402e6ce2285a5de3a6af6b8a182741551c36",
+    "audit_code": "fa477dbd3239e80f94a65666609948e4e0e2144722ef3ef506427f361ee55670",
+    "raw_release": "5d6cc59332d965d1762ac181dbaa9a1938b3f4dcd3d3ba5ff4bf5fdb1ac115e0",
+    "public_input": "e9b3f76f3ac95cc2a77d3a4fec28f46c07271a736a2cafb478ff7d49bb022a1e",
+    "reference": "e5788c2fb4dc416ae8a600c383fea5c656e31cf84f0aff91cb78e32896278c5f"
+  },
+  "sensitivity": {
+    "0.0": {
+      "candidate_pct": 91.40401146131805,
+      "candidate_minus_control_pp": {
+        "matched_independent": 1.4326647564469914,
+        "matched_ec2": 0.0,
+        "matched_mi": 0.0,
+        "locked_plan": 0.0,
+        "same_read_marginal_map": 0.0,
+        "same_read_without_public_rules": 43.83954154727794
+      }
+    },
+    "0.1": {
+      "candidate_pct": 89.62545265099189,
+      "candidate_minus_control_pp": {
+        "matched_independent": 1.444362272539594,
+        "matched_ec2": 0.023916382138738142,
+        "matched_mi": 0.02608467058276042,
+        "locked_plan": -0.00017687219215394955,
+        "same_read_marginal_map": 0.0021517557959473427,
+        "same_read_without_public_rules": 45.093790454045546
+      }
+    },
+    "0.25": {
+      "candidate_pct": 86.95761443550263,
+      "candidate_minus_control_pp": {
+        "matched_independent": 1.4619085466784978,
+        "matched_ec2": 0.05979095534684536,
+        "matched_mi": 0.06521167645690104,
+        "locked_plan": -0.0004421804803848739,
+        "same_read_marginal_map": 0.005379389489868357,
+        "same_read_without_public_rules": 46.97516381419696
+      }
+    },
+    "0.4": {
+      "candidate_pct": 84.28977622001338,
+      "candidate_minus_control_pp": {
+        "matched_independent": 1.4794548208174019,
+        "matched_ec2": 0.09566552855495257,
+        "matched_mi": 0.10433868233104168,
+        "locked_plan": -0.0007074887686157982,
+        "same_read_marginal_map": 0.008607023183789371,
+        "same_read_without_public_rules": 48.856537174348375
+      }
+    },
+    "0.6": {
+      "candidate_pct": 80.73265859936103,
+      "candidate_minus_control_pp": {
+        "matched_independent": 1.5028498530026069,
+        "matched_ec2": 0.14349829283242888,
+        "matched_mi": 0.1565080234965625,
+        "locked_plan": -0.0010612331529236973,
+        "same_read_marginal_map": 0.012910534775684056,
+        "same_read_without_public_rules": 51.36503498788359
+      }
+    },
+    "1.0": {
+      "candidate_pct": 73.61842335805636,
+      "candidate_minus_control_pp": {
+        "matched_independent": 1.5496399173730173,
+        "matched_ec2": 0.23916382138738143,
+        "matched_mi": 0.26084670582760416,
+        "locked_plan": -0.0017687219215394955,
+        "same_read_marginal_map": 0.021517557959473427,
+        "same_read_without_public_rules": 56.382030614954026
+      }
+    }
+  },
+  "dialogue_influence_at_0.25": {
+    "matched_independent": {
+      "positive_dialogues": 47,
+      "negative_dialogues": 5,
+      "zero_dialogues": 141,
+      "leave_one_dialogue_out_range_pp": [
+        0.8317242269559507,
+        1.9035006477409349
+      ],
+      "largest_share_of_positive_mass_pct": 32.73239093850078
+    },
+    "matched_ec2": {
+      "positive_dialogues": 7,
+      "negative_dialogues": 1,
+      "zero_dialogues": 185,
+      "leave_one_dialogue_out_range_pp": [
+        0.028559807759631815,
+        0.0630043460143961
+      ],
+      "largest_share_of_positive_mass_pct": 50.553868256228654
+    },
+    "matched_mi": {
+      "positive_dialogues": 9,
+      "negative_dialogues": 1,
+      "zero_dialogues": 183,
+      "leave_one_dialogue_out_range_pp": [
+        0.034011772219025,
+        0.06724904657006599
+      ],
+      "largest_share_of_positive_mass_pct": 47.36295264295075
+    },
+    "locked_plan": {
+      "positive_dialogues": 0,
+      "negative_dialogues": 1,
+      "zero_dialogues": 192,
+      "leave_one_dialogue_out_range_pp": [
+        -0.0004486075222509331,
+        0.0
+      ],
+      "largest_share_of_positive_mass_pct": null
+    },
+    "same_read_marginal_map": {
+      "positive_dialogues": 2,
+      "negative_dialogues": 0,
+      "zero_dialogues": 191,
+      "leave_one_dialogue_out_range_pp": [
+        0.0019069412662090007,
+        0.005457578290593188
+      ],
+      "largest_share_of_positive_mass_pct": 64.95726495726495
+    },
+    "same_read_without_public_rules": {
+      "positive_dialogues": 158,
+      "negative_dialogues": 0,
+      "zero_dialogues": 35,
+      "leave_one_dialogue_out_range_pp": [
+        46.515410899291155,
+        47.445149563958935
+      ],
+      "largest_share_of_positive_mass_pct": 1.8520885067086175
+    }
+  }
+}

@@ -1,0 +1,12 @@
+# Versions used for the archived CPU DMR comparisons.
+numpy==2.3.5
+scipy==1.16.1
+scikit-learn==1.6.1
+joblib==1.5.1
+threadpoolctl==3.6.0
+torch==2.7.1
+transformers==4.57.0
+huggingface-hub==0.36.0
+safetensors==0.6.2
+PyYAML==6.0.2
+pytest==9.0.2

@@ -1,0 +1,3681 @@
+{
+  "family": 256,
+  "comparisons": [
+    {
+      "cell": "id",
+      "horizon": 1,
+      "control": "align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        55.0,
+        38.125,
+        71.875
+      ],
+      "improved": 88,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 1,
+      "control": "cached_context",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        17.5,
+        1.875,
+        40.0
+      ],
+      "improved": 28,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 1,
+      "control": "copy",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        51.875,
+        33.75,
+        70.625
+      ],
+      "improved": 83,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 1,
+      "control": "fresh_direct",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        18.125,
+        1.875,
+        40.0
+      ],
+      "improved": 29,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 1,
+      "control": "fresh_reencode",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        18.125,
+        1.875,
+        40.0
+      ],
+      "improved": 29,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 1,
+      "control": "preserve",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        54.375,
+        36.875,
+        73.125
+      ],
+      "improved": 87,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 1,
+      "control": "preserve_align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        55.0,
+        37.5,
+        73.125
+      ],
+      "improved": 88,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 1,
+      "control": "recurrent",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        53.125,
+        34.375,
+        71.875
+      ],
+      "improved": 85,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 2,
+      "control": "align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        85.625,
+        74.375,
+        95.625
+      ],
+      "improved": 137,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 2,
+      "control": "cached_context",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        23.75,
+        8.125,
+        43.125
+      ],
+      "improved": 38,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 2,
+      "control": "copy",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        46.25,
+        32.5,
+        61.875
+      ],
+      "improved": 74,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 2,
+      "control": "fresh_direct",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        17.5,
+        1.875,
+        39.375
+      ],
+      "improved": 28,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 2,
+      "control": "fresh_reencode",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        17.5,
+        1.875,
+        39.375
+      ],
+      "improved": 28,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 2,
+      "control": "preserve",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        90.625,
+        80.625,
+        98.75
+      ],
+      "improved": 145,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 2,
+      "control": "preserve_align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        88.125,
+        79.375,
+        96.25
+      ],
+      "improved": 141,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 2,
+      "control": "recurrent",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        93.125,
+        83.75,
+        100.0
+      ],
+      "improved": 149,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 4,
+      "control": "align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        97.5,
+        92.5,
+        100.0
+      ],
+      "improved": 156,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 4,
+      "control": "cached_context",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        38.125,
+        21.875,
+        56.875
+      ],
+      "improved": 61,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 4,
+      "control": "copy",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        54.375,
+        42.5,
+        66.875
+      ],
+      "improved": 87,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 4,
+      "control": "fresh_direct",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        18.125,
+        2.5,
+        39.375
+      ],
+      "improved": 29,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 4,
+      "control": "fresh_reencode",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        18.125,
+        2.5,
+        39.375
+      ],
+      "improved": 29,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 4,
+      "control": "preserve",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        95.625,
+        88.125,
+        100.0
+      ],
+      "improved": 153,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 4,
+      "control": "preserve_align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        96.875,
+        89.375,
+        100.0
+      ],
+      "improved": 155,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 4,
+      "control": "recurrent",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        98.75,
+        94.375,
+        100.0
+      ],
+      "improved": 158,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 8,
+      "control": "align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 8,
+      "control": "cached_context",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        50.625,
+        34.375,
+        67.5
+      ],
+      "improved": 81,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 8,
+      "control": "copy",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        60.625,
+        46.875,
+        76.25
+      ],
+      "improved": 97,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 8,
+      "control": "fresh_direct",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        20.0,
+        2.5,
+        44.375
+      ],
+      "improved": 32,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 8,
+      "control": "fresh_reencode",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        20.0,
+        2.5,
+        44.375
+      ],
+      "improved": 32,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 8,
+      "control": "preserve",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        96.25,
+        87.5,
+        100.0
+      ],
+      "improved": 154,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 8,
+      "control": "preserve_align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        96.875,
+        89.375,
+        100.0
+      ],
+      "improved": 155,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 8,
+      "control": "recurrent",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 16,
+      "control": "align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 16,
+      "control": "cached_context",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        68.75,
+        56.25,
+        81.875
+      ],
+      "improved": 110,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 16,
+      "control": "copy",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        66.25,
+        55.625,
+        78.75
+      ],
+      "improved": 106,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 16,
+      "control": "fresh_direct",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        21.875,
+        3.125,
+        46.875
+      ],
+      "improved": 35,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 16,
+      "control": "fresh_reencode",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        21.875,
+        3.125,
+        46.875
+      ],
+      "improved": 35,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 16,
+      "control": "preserve",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        99.375,
+        96.25,
+        100.0
+      ],
+      "improved": 159,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 16,
+      "control": "preserve_align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        99.375,
+        96.25,
+        100.0
+      ],
+      "improved": 159,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 16,
+      "control": "recurrent",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 32,
+      "control": "align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 32,
+      "control": "cached_context",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        76.875,
+        66.25,
+        86.875
+      ],
+      "improved": 123,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 32,
+      "control": "copy",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        65.625,
+        53.75,
+        78.125
+      ],
+      "improved": 105,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 32,
+      "control": "fresh_direct",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        21.25,
+        3.125,
+        45.0
+      ],
+      "improved": 34,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 32,
+      "control": "fresh_reencode",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        21.25,
+        3.125,
+        45.0
+      ],
+      "improved": 34,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 32,
+      "control": "preserve",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 32,
+      "control": "preserve_align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 32,
+      "control": "recurrent",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 64,
+      "control": "align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 64,
+      "control": "cached_context",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        82.5,
+        71.875,
+        91.25
+      ],
+      "improved": 132,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 64,
+      "control": "copy",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        68.125,
+        58.125,
+        80.0
+      ],
+      "improved": 109,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 64,
+      "control": "fresh_direct",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        21.25,
+        3.125,
+        43.75
+      ],
+      "improved": 34,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 64,
+      "control": "fresh_reencode",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        21.25,
+        3.125,
+        43.75
+      ],
+      "improved": 34,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 64,
+      "control": "preserve",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 64,
+      "control": "preserve_align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 64,
+      "control": "recurrent",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 128,
+      "control": "align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 128,
+      "control": "cached_context",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        83.75,
+        75.625,
+        91.875
+      ],
+      "improved": 134,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 128,
+      "control": "copy",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        67.5,
+        57.5,
+        79.375
+      ],
+      "improved": 108,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 128,
+      "control": "fresh_direct",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        19.375,
+        2.5,
+        41.25
+      ],
+      "improved": 31,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 128,
+      "control": "fresh_reencode",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        19.375,
+        2.5,
+        41.25
+      ],
+      "improved": 31,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 128,
+      "control": "preserve",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 128,
+      "control": "preserve_align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "id",
+      "horizon": 128,
+      "control": "recurrent",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 1,
+      "control": "align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        85.0,
+        69.375,
+        96.25
+      ],
+      "improved": 136,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 1,
+      "control": "cached_context",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        68.75,
+        46.875,
+        88.125
+      ],
+      "improved": 110,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 1,
+      "control": "copy",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        85.625,
+        70.0,
+        96.875
+      ],
+      "improved": 137,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 1,
+      "control": "fresh_direct",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        70.625,
+        48.125,
+        89.375
+      ],
+      "improved": 113,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 1,
+      "control": "fresh_reencode",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        70.625,
+        48.125,
+        89.375
+      ],
+      "improved": 113,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 1,
+      "control": "preserve",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        83.75,
+        68.75,
+        95.0
+      ],
+      "improved": 134,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 1,
+      "control": "preserve_align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        85.0,
+        69.375,
+        96.25
+      ],
+      "improved": 136,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 1,
+      "control": "recurrent",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        84.375,
+        67.5,
+        96.875
+      ],
+      "improved": 135,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 2,
+      "control": "align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        94.375,
+        85.625,
+        100.0
+      ],
+      "improved": 151,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 2,
+      "control": "cached_context",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        70.625,
+        49.375,
+        88.75
+      ],
+      "improved": 113,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 2,
+      "control": "copy",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        81.875,
+        65.0,
+        95.0
+      ],
+      "improved": 131,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 2,
+      "control": "fresh_direct",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        71.25,
+        49.375,
+        89.375
+      ],
+      "improved": 114,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 2,
+      "control": "fresh_reencode",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        71.25,
+        49.375,
+        89.375
+      ],
+      "improved": 114,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 2,
+      "control": "preserve",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        96.875,
+        89.375,
+        100.0
+      ],
+      "improved": 155,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 2,
+      "control": "preserve_align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        91.875,
+        82.5,
+        98.75
+      ],
+      "improved": 147,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 2,
+      "control": "recurrent",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        96.875,
+        89.375,
+        100.0
+      ],
+      "improved": 155,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 4,
+      "control": "align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        99.375,
+        96.25,
+        100.0
+      ],
+      "improved": 159,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 4,
+      "control": "cached_context",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        78.75,
+        60.0,
+        94.375
+      ],
+      "improved": 126,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 4,
+      "control": "copy",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        83.125,
+        66.875,
+        95.625
+      ],
+      "improved": 133,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 4,
+      "control": "fresh_direct",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        73.75,
+        52.5,
+        91.25
+      ],
+      "improved": 118,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 4,
+      "control": "fresh_reencode",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        73.75,
+        52.5,
+        91.25
+      ],
+      "improved": 118,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 4,
+      "control": "preserve",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        98.75,
+        94.375,
+        100.0
+      ],
+      "improved": 158,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 4,
+      "control": "preserve_align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        95.625,
+        86.875,
+        100.0
+      ],
+      "improved": 153,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 4,
+      "control": "recurrent",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        99.375,
+        96.25,
+        100.0
+      ],
+      "improved": 159,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 8,
+      "control": "align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 8,
+      "control": "cached_context",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        85.625,
+        71.875,
+        96.25
+      ],
+      "improved": 137,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 8,
+      "control": "copy",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        86.875,
+        75.0,
+        96.875
+      ],
+      "improved": 139,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 8,
+      "control": "fresh_direct",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        74.375,
+        53.125,
+        91.875
+      ],
+      "improved": 119,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 8,
+      "control": "fresh_reencode",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        74.375,
+        53.125,
+        91.875
+      ],
+      "improved": 119,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 8,
+      "control": "preserve",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        99.375,
+        96.25,
+        100.0
+      ],
+      "improved": 159,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 8,
+      "control": "preserve_align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        97.5,
+        88.75,
+        100.0
+      ],
+      "improved": 156,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 8,
+      "control": "recurrent",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 16,
+      "control": "align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 16,
+      "control": "cached_context",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        86.875,
+        73.75,
+        96.875
+      ],
+      "improved": 139,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 16,
+      "control": "copy",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        86.25,
+        73.125,
+        96.875
+      ],
+      "improved": 138,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 16,
+      "control": "fresh_direct",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        69.375,
+        46.875,
+        88.75
+      ],
+      "improved": 111,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 16,
+      "control": "fresh_reencode",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        69.375,
+        46.875,
+        88.75
+      ],
+      "improved": 111,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 16,
+      "control": "preserve",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 16,
+      "control": "preserve_align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        99.375,
+        96.25,
+        100.0
+      ],
+      "improved": 159,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 16,
+      "control": "recurrent",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 32,
+      "control": "align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 32,
+      "control": "cached_context",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        93.75,
+        86.25,
+        99.375
+      ],
+      "improved": 150,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 32,
+      "control": "copy",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        88.125,
+        77.5,
+        96.875
+      ],
+      "improved": 141,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 32,
+      "control": "fresh_direct",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        68.125,
+        46.875,
+        86.875
+      ],
+      "improved": 109,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 32,
+      "control": "fresh_reencode",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        68.125,
+        46.875,
+        86.875
+      ],
+      "improved": 109,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 32,
+      "control": "preserve",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 32,
+      "control": "preserve_align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 32,
+      "control": "recurrent",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 64,
+      "control": "align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 64,
+      "control": "cached_context",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        95.0,
+        87.5,
+        100.0
+      ],
+      "improved": 152,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 64,
+      "control": "copy",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        88.125,
+        76.875,
+        96.875
+      ],
+      "improved": 141,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 64,
+      "control": "fresh_direct",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        71.875,
+        51.25,
+        88.75
+      ],
+      "improved": 115,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 64,
+      "control": "fresh_reencode",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        71.875,
+        51.25,
+        88.75
+      ],
+      "improved": 115,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 64,
+      "control": "preserve",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 64,
+      "control": "preserve_align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 64,
+      "control": "recurrent",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 128,
+      "control": "align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 128,
+      "control": "cached_context",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        91.875,
+        80.0,
+        100.0
+      ],
+      "improved": 147,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 128,
+      "control": "copy",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        85.625,
+        73.125,
+        95.625
+      ],
+      "improved": 137,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 128,
+      "control": "fresh_direct",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        70.625,
+        50.0,
+        88.125
+      ],
+      "improved": 113,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 128,
+      "control": "fresh_reencode",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        70.625,
+        50.0,
+        88.125
+      ],
+      "improved": 113,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 128,
+      "control": "preserve",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 128,
+      "control": "preserve_align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "structure",
+      "horizon": 128,
+      "control": "recurrent",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 1,
+      "control": "align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        84.375,
+        68.75,
+        96.25
+      ],
+      "improved": 135,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 1,
+      "control": "cached_context",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        55.0,
+        25.625,
+        83.125
+      ],
+      "improved": 88,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 1,
+      "control": "copy",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        71.875,
+        53.75,
+        88.75
+      ],
+      "improved": 115,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 1,
+      "control": "fresh_direct",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        54.375,
+        25.625,
+        82.5
+      ],
+      "improved": 87,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 1,
+      "control": "fresh_reencode",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        54.375,
+        25.625,
+        82.5
+      ],
+      "improved": 87,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 1,
+      "control": "preserve",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        85.625,
+        71.875,
+        96.25
+      ],
+      "improved": 137,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 1,
+      "control": "preserve_align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        82.5,
+        68.125,
+        94.375
+      ],
+      "improved": 132,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 1,
+      "control": "recurrent",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        86.875,
+        73.75,
+        96.875
+      ],
+      "improved": 139,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 2,
+      "control": "align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        94.375,
+        85.625,
+        100.0
+      ],
+      "improved": 151,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 2,
+      "control": "cached_context",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        68.75,
+        45.0,
+        90.0
+      ],
+      "improved": 110,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 2,
+      "control": "copy",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        71.25,
+        51.875,
+        89.375
+      ],
+      "improved": 114,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 2,
+      "control": "fresh_direct",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        53.75,
+        24.375,
+        82.5
+      ],
+      "improved": 86,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 2,
+      "control": "fresh_reencode",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        53.75,
+        24.375,
+        82.5
+      ],
+      "improved": 86,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 2,
+      "control": "preserve",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        98.75,
+        94.375,
+        100.0
+      ],
+      "improved": 158,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 2,
+      "control": "preserve_align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        93.125,
+        84.375,
+        99.375
+      ],
+      "improved": 149,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 2,
+      "control": "recurrent",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 4,
+      "control": "align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 4,
+      "control": "cached_context",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        75.625,
+        57.5,
+        91.875
+      ],
+      "improved": 121,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 4,
+      "control": "copy",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        73.75,
+        55.625,
+        90.625
+      ],
+      "improved": 118,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 4,
+      "control": "fresh_direct",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        52.5,
+        21.875,
+        82.5
+      ],
+      "improved": 84,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 4,
+      "control": "fresh_reencode",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        52.5,
+        21.875,
+        82.5
+      ],
+      "improved": 84,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 4,
+      "control": "preserve",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 4,
+      "control": "preserve_align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        98.125,
+        91.25,
+        100.0
+      ],
+      "improved": 157,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 4,
+      "control": "recurrent",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 8,
+      "control": "align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 8,
+      "control": "cached_context",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        88.75,
+        76.875,
+        98.125
+      ],
+      "improved": 142,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 8,
+      "control": "copy",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        77.5,
+        62.5,
+        91.875
+      ],
+      "improved": 124,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 8,
+      "control": "fresh_direct",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        53.125,
+        24.375,
+        81.25
+      ],
+      "improved": 85,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 8,
+      "control": "fresh_reencode",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        53.125,
+        24.375,
+        81.25
+      ],
+      "improved": 85,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 8,
+      "control": "preserve",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 8,
+      "control": "preserve_align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 8,
+      "control": "recurrent",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 16,
+      "control": "align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 16,
+      "control": "cached_context",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        88.125,
+        75.625,
+        97.5
+      ],
+      "improved": 141,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 16,
+      "control": "copy",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        76.875,
+        60.625,
+        91.875
+      ],
+      "improved": 123,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 16,
+      "control": "fresh_direct",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        51.875,
+        23.125,
+        80.625
+      ],
+      "improved": 83,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 16,
+      "control": "fresh_reencode",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        51.875,
+        23.125,
+        80.625
+      ],
+      "improved": 83,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 16,
+      "control": "preserve",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 16,
+      "control": "preserve_align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 16,
+      "control": "recurrent",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 32,
+      "control": "align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 32,
+      "control": "cached_context",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        93.125,
+        86.875,
+        98.75
+      ],
+      "improved": 149,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 32,
+      "control": "copy",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        79.375,
+        66.25,
+        92.5
+      ],
+      "improved": 127,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 32,
+      "control": "fresh_direct",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        52.5,
+        23.75,
+        80.625
+      ],
+      "improved": 84,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 32,
+      "control": "fresh_reencode",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        52.5,
+        23.75,
+        80.625
+      ],
+      "improved": 84,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 32,
+      "control": "preserve",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 32,
+      "control": "preserve_align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 32,
+      "control": "recurrent",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 64,
+      "control": "align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 64,
+      "control": "cached_context",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        94.375,
+        88.125,
+        99.375
+      ],
+      "improved": 151,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 64,
+      "control": "copy",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        77.5,
+        62.5,
+        91.875
+      ],
+      "improved": 124,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 64,
+      "control": "fresh_direct",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        53.75,
+        25.0,
+        81.875
+      ],
+      "improved": 86,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 64,
+      "control": "fresh_reencode",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        53.75,
+        25.0,
+        81.875
+      ],
+      "improved": 86,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 64,
+      "control": "preserve",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 64,
+      "control": "preserve_align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 64,
+      "control": "recurrent",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 128,
+      "control": "align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 128,
+      "control": "cached_context",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        96.875,
+        91.25,
+        100.0
+      ],
+      "improved": 155,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 128,
+      "control": "copy",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        80.0,
+        67.5,
+        92.5
+      ],
+      "improved": 128,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 128,
+      "control": "fresh_direct",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        52.5,
+        23.125,
+        81.25
+      ],
+      "improved": 84,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 128,
+      "control": "fresh_reencode",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        52.5,
+        23.125,
+        81.25
+      ],
+      "improved": 84,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 128,
+      "control": "preserve",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 128,
+      "control": "preserve_align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "size",
+      "horizon": 128,
+      "control": "recurrent",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 1,
+      "control": "align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 1,
+      "control": "cached_context",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        99.375,
+        96.25,
+        100.0
+      ],
+      "improved": 159,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 1,
+      "control": "copy",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 1,
+      "control": "fresh_direct",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 1,
+      "control": "fresh_reencode",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 1,
+      "control": "preserve",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        99.375,
+        96.25,
+        100.0
+      ],
+      "improved": 159,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 1,
+      "control": "preserve_align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        98.75,
+        94.375,
+        100.0
+      ],
+      "improved": 158,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 1,
+      "control": "recurrent",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 2,
+      "control": "align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 2,
+      "control": "cached_context",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 2,
+      "control": "copy",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 2,
+      "control": "fresh_direct",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 2,
+      "control": "fresh_reencode",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 2,
+      "control": "preserve",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 2,
+      "control": "preserve_align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 2,
+      "control": "recurrent",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 4,
+      "control": "align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 4,
+      "control": "cached_context",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 4,
+      "control": "copy",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 4,
+      "control": "fresh_direct",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 4,
+      "control": "fresh_reencode",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 4,
+      "control": "preserve",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 4,
+      "control": "preserve_align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 4,
+      "control": "recurrent",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 8,
+      "control": "align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 8,
+      "control": "cached_context",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 8,
+      "control": "copy",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 8,
+      "control": "fresh_direct",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        99.375,
+        96.25,
+        100.0
+      ],
+      "improved": 159,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 8,
+      "control": "fresh_reencode",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        99.375,
+        96.25,
+        100.0
+      ],
+      "improved": 159,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 8,
+      "control": "preserve",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 8,
+      "control": "preserve_align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 8,
+      "control": "recurrent",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 16,
+      "control": "align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 16,
+      "control": "cached_context",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 16,
+      "control": "copy",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 16,
+      "control": "fresh_direct",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 16,
+      "control": "fresh_reencode",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 16,
+      "control": "preserve",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 16,
+      "control": "preserve_align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 16,
+      "control": "recurrent",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 32,
+      "control": "align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 32,
+      "control": "cached_context",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        99.375,
+        96.25,
+        100.0
+      ],
+      "improved": 159,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 32,
+      "control": "copy",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 32,
+      "control": "fresh_direct",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 32,
+      "control": "fresh_reencode",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 32,
+      "control": "preserve",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 32,
+      "control": "preserve_align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 32,
+      "control": "recurrent",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 64,
+      "control": "align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 64,
+      "control": "cached_context",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        99.375,
+        96.25,
+        100.0
+      ],
+      "improved": 159,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 64,
+      "control": "copy",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 64,
+      "control": "fresh_direct",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 64,
+      "control": "fresh_reencode",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 64,
+      "control": "preserve",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 64,
+      "control": "preserve_align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 64,
+      "control": "recurrent",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 128,
+      "control": "align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 128,
+      "control": "cached_context",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 128,
+      "control": "copy",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 128,
+      "control": "fresh_direct",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        99.375,
+        96.25,
+        100.0
+      ],
+      "improved": 159,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 128,
+      "control": "fresh_reencode",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        99.375,
+        96.25,
+        100.0
+      ],
+      "improved": 159,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 128,
+      "control": "preserve",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 128,
+      "control": "preserve_align",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    },
+    {
+      "cell": "joint",
+      "horizon": 128,
+      "control": "recurrent",
+      "rows": 160,
+      "sources": 32,
+      "pp": [
+        100.0,
+        100.0,
+        100.0
+      ],
+      "improved": 160,
+      "regressed": 0
+    }
+  ],
+  "original_terminal_exact": {
+    "1": {
+      "symbolic": 640,
+      "recurrent": 121,
+      "preserve": 123,
+      "align": 121,
+      "preserve_align": 126,
+      "copy": 145,
+      "fresh_reencode": 251,
+      "cached_context": 255,
+      "fresh_direct": 251
+    },
+    "2": {
+      "symbolic": 640,
+      "recurrent": 16,
+      "preserve": 22,
+      "align": 41,
+      "preserve_align": 43,
+      "copy": 161,
+      "fresh_reencode": 252,
+      "cached_context": 219,
+      "fresh_direct": 252
+    },
+    "4": {
+      "symbolic": 640,
+      "recurrent": 3,
+      "preserve": 9,
+      "align": 5,
+      "preserve_align": 15,
+      "copy": 142,
+      "fresh_reencode": 249,
+      "cached_context": 172,
+      "fresh_direct": 249
+    },
+    "8": {
+      "symbolic": 640,
+      "recurrent": 0,
+      "preserve": 7,
+      "align": 0,
+      "preserve_align": 9,
+      "copy": 120,
+      "fresh_reencode": 245,
+      "cached_context": 120,
+      "fresh_direct": 245
+    },
+    "16": {
+      "symbolic": 640,
+      "recurrent": 0,
+      "preserve": 1,
+      "align": 0,
+      "preserve_align": 2,
+      "copy": 113,
+      "fresh_reencode": 251,
+      "cached_context": 90,
+      "fresh_direct": 251
+    },
+    "32": {
+      "symbolic": 640,
+      "recurrent": 0,
+      "preserve": 0,
+      "align": 0,
+      "preserve_align": 0,
+      "copy": 107,
+      "fresh_reencode": 253,
+      "cached_context": 59,
+      "fresh_direct": 253
+    },
+    "64": {
+      "symbolic": 640,
+      "recurrent": 0,
+      "preserve": 0,
+      "align": 0,
+      "preserve_align": 0,
+      "copy": 106,
+      "fresh_reencode": 245,
+      "cached_context": 46,
+      "fresh_direct": 245
+    },
+    "128": {
+      "symbolic": 640,
+      "recurrent": 0,
+      "preserve": 0,
+      "align": 0,
+      "preserve_align": 0,
+      "copy": 107,
+      "fresh_reencode": 253,
+      "cached_context": 44,
+      "fresh_direct": 253
+    }
+  },
+  "matches_exact_reference": 640,
+  "passed": true
+}

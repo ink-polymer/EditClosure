@@ -1,0 +1,1193 @@
+{
+  "stage": "dag_closed_single_thread_cpu_timing",
+  "source": "8b5222d37f3fa5a190b7b5e97f7c6f0134b67ca22fffa056f2c217ec3a4438bc",
+  "fit": "5471c067d8dbfaaeca53439517e20c585e62b21401b598901e82d7048ce0755d",
+  "lock": "4ea3cf30d7536c560f9e5c13f8dd53b9d5c8163fe0095a4d7a9910cc68325e65",
+  "predictions": "7fb1d5905273646681c39b5ab599fadb6f46146c9bb2a3a53e06ea2e1f281ffe",
+  "roster": "56d5e5a7ee2eda7d3bbef9050b18e93bfefd7c21f7f8a70ceab8ca45a38bb38d",
+  "scheduler": "e69bbd0090cd59d34f038f63b6bc353791c56268046a93ccf6417193ec9b14df",
+  "bitmap": "97161d5d14a57fe59d12c68164c37e890004d80a2c0d63ab6b1d898be25b80af",
+  "bitmap_single_root_writes_checked": 16384,
+  "work": "f260d4e444835dfcbc2c95eb11dc8fad477cf8056b1dfd5f31ee43092323db03",
+  "host": "Linux-5.15.0-56-generic-x86_64-with-glibc2.35",
+  "python": "3.11.4",
+  "cases": 640,
+  "rounds": [
+    {
+      "order": [
+        "full_skip_noops",
+        "descendants_skip_noops",
+        "editclosure",
+        "editclosure_bitmap"
+      ],
+      "elapsed_ns_by_group": {
+        "full_skip_noops": {
+          "id": [
+            8449428,
+            79281437
+          ],
+          "structure": [
+            8127468,
+            76961037
+          ],
+          "size": [
+            18354458,
+            174182962
+          ],
+          "joint": [
+            19295012,
+            183411351
+          ]
+        },
+        "descendants_skip_noops": {
+          "id": [
+            11993500,
+            50897363
+          ],
+          "structure": [
+            11908923,
+            53995835
+          ],
+          "size": [
+            28465268,
+            112799657
+          ],
+          "joint": [
+            30262892,
+            142450614
+          ]
+        },
+        "editclosure": {
+          "id": [
+            9930025,
+            56753631
+          ],
+          "structure": [
+            9824301,
+            52685281
+          ],
+          "size": [
+            22800916,
+            115494642
+          ],
+          "joint": [
+            23818292,
+            99337668
+          ]
+        },
+        "editclosure_bitmap": {
+          "id": [
+            9551444,
+            50033581
+          ],
+          "structure": [
+            9504638,
+            46508674
+          ],
+          "size": [
+            21895661,
+            100165090
+          ],
+          "joint": [
+            23112002,
+            87360561
+          ]
+        }
+      }
+    },
+    {
+      "order": [
+        "descendants_skip_noops",
+        "editclosure",
+        "editclosure_bitmap",
+        "full_skip_noops"
+      ],
+      "elapsed_ns_by_group": {
+        "full_skip_noops": {
+          "id": [
+            8022148,
+            76539262
+          ],
+          "structure": [
+            8001815,
+            76752552
+          ],
+          "size": [
+            18320768,
+            175158061
+          ],
+          "joint": [
+            19116037,
+            182903780
+          ]
+        },
+        "descendants_skip_noops": {
+          "id": [
+            11852699,
+            49243027
+          ],
+          "structure": [
+            18425600,
+            83122325
+          ],
+          "size": [
+            29407652,
+            118952913
+          ],
+          "joint": [
+            30181699,
+            142469305
+          ]
+        },
+        "editclosure": {
+          "id": [
+            9954467,
+            57043481
+          ],
+          "structure": [
+            9874922,
+            52946241
+          ],
+          "size": [
+            22777856,
+            116191289
+          ],
+          "joint": [
+            23694391,
+            99304174
+          ]
+        },
+        "editclosure_bitmap": {
+          "id": [
+            9493084,
+            49880194
+          ],
+          "structure": [
+            9469389,
+            46691284
+          ],
+          "size": [
+            21841032,
+            100222308
+          ],
+          "joint": [
+            22995319,
+            87320861
+          ]
+        }
+      }
+    },
+    {
+      "order": [
+        "editclosure",
+        "editclosure_bitmap",
+        "full_skip_noops",
+        "descendants_skip_noops"
+      ],
+      "elapsed_ns_by_group": {
+        "full_skip_noops": {
+          "id": [
+            7950654,
+            76588969
+          ],
+          "structure": [
+            7936077,
+            76905929
+          ],
+          "size": [
+            18058120,
+            173307579
+          ],
+          "joint": [
+            19064059,
+            182596780
+          ]
+        },
+        "descendants_skip_noops": {
+          "id": [
+            11776258,
+            49187997
+          ],
+          "structure": [
+            11743896,
+            53885194
+          ],
+          "size": [
+            28183817,
+            111684788
+          ],
+          "joint": [
+            29949805,
+            141771080
+          ]
+        },
+        "editclosure": {
+          "id": [
+            9764170,
+            56656719
+          ],
+          "structure": [
+            9746536,
+            52846930
+          ],
+          "size": [
+            22721206,
+            115460562
+          ],
+          "joint": [
+            23580040,
+            98988441
+          ]
+        },
+        "editclosure_bitmap": {
+          "id": [
+            9406835,
+            51244095
+          ],
+          "structure": [
+            9364761,
+            46545059
+          ],
+          "size": [
+            21823173,
+            100373899
+          ],
+          "joint": [
+            22926590,
+            87272404
+          ]
+        }
+      }
+    },
+    {
+      "order": [
+        "editclosure_bitmap",
+        "full_skip_noops",
+        "descendants_skip_noops",
+        "editclosure"
+      ],
+      "elapsed_ns_by_group": {
+        "full_skip_noops": {
+          "id": [
+            7907385,
+            76281232
+          ],
+          "structure": [
+            7900131,
+            76557225
+          ],
+          "size": [
+            18075259,
+            173189476
+          ],
+          "joint": [
+            19125604,
+            182833938
+          ]
+        },
+        "descendants_skip_noops": {
+          "id": [
+            11681282,
+            49101172
+          ],
+          "structure": [
+            12494918,
+            57353586
+          ],
+          "size": [
+            28010784,
+            111998371
+          ],
+          "joint": [
+            30101232,
+            143697292
+          ]
+        },
+        "editclosure": {
+          "id": [
+            9733017,
+            56435223
+          ],
+          "structure": [
+            9643343,
+            52337517
+          ],
+          "size": [
+            22502364,
+            114902210
+          ],
+          "joint": [
+            23539448,
+            98444055
+          ]
+        },
+        "editclosure_bitmap": {
+          "id": [
+            9296684,
+            49641121
+          ],
+          "structure": [
+            9261094,
+            46190712
+          ],
+          "size": [
+            21761501,
+            100040258
+          ],
+          "joint": [
+            22852006,
+            86872469
+          ]
+        }
+      }
+    },
+    {
+      "order": [
+        "full_skip_noops",
+        "descendants_skip_noops",
+        "editclosure",
+        "editclosure_bitmap"
+      ],
+      "elapsed_ns_by_group": {
+        "full_skip_noops": {
+          "id": [
+            7856089,
+            76275694
+          ],
+          "structure": [
+            7908078,
+            76707166
+          ],
+          "size": [
+            18127322,
+            173060273
+          ],
+          "joint": [
+            19155353,
+            183688108
+          ]
+        },
+        "descendants_skip_noops": {
+          "id": [
+            11687143,
+            48901962
+          ],
+          "structure": [
+            11666478,
+            53450940
+          ],
+          "size": [
+            27945887,
+            111444094
+          ],
+          "joint": [
+            29836780,
+            141350868
+          ]
+        },
+        "editclosure": {
+          "id": [
+            9661714,
+            56255073
+          ],
+          "structure": [
+            9628598,
+            52213041
+          ],
+          "size": [
+            22395473,
+            114554875
+          ],
+          "joint": [
+            24902897,
+            99116991
+          ]
+        },
+        "editclosure_bitmap": {
+          "id": [
+            9406402,
+            50147861
+          ],
+          "structure": [
+            9311485,
+            46420946
+          ],
+          "size": [
+            21738820,
+            99777157
+          ],
+          "joint": [
+            22804241,
+            86596133
+          ]
+        }
+      }
+    },
+    {
+      "order": [
+        "descendants_skip_noops",
+        "editclosure",
+        "editclosure_bitmap",
+        "full_skip_noops"
+      ],
+      "elapsed_ns_by_group": {
+        "full_skip_noops": {
+          "id": [
+            7830968,
+            75928651
+          ],
+          "structure": [
+            7856029,
+            76313101
+          ],
+          "size": [
+            17994206,
+            172584938
+          ],
+          "joint": [
+            18932957,
+            181924408
+          ]
+        },
+        "descendants_skip_noops": {
+          "id": [
+            11591021,
+            48731336
+          ],
+          "structure": [
+            11587483,
+            53296699
+          ],
+          "size": [
+            27902261,
+            111473139
+          ],
+          "joint": [
+            29731439,
+            141339845
+          ]
+        },
+        "editclosure": {
+          "id": [
+            9602129,
+            56126992
+          ],
+          "structure": [
+            9566400,
+            52106536
+          ],
+          "size": [
+            22268142,
+            114060738
+          ],
+          "joint": [
+            23529516,
+            98256882
+          ]
+        },
+        "editclosure_bitmap": {
+          "id": [
+            9276221,
+            49523527
+          ],
+          "structure": [
+            9248727,
+            46002174
+          ],
+          "size": [
+            21698775,
+            99576354
+          ],
+          "joint": [
+            22796892,
+            86502303
+          ]
+        }
+      }
+    },
+    {
+      "order": [
+        "editclosure",
+        "editclosure_bitmap",
+        "full_skip_noops",
+        "descendants_skip_noops"
+      ],
+      "elapsed_ns_by_group": {
+        "full_skip_noops": {
+          "id": [
+            7818668,
+            75679151
+          ],
+          "structure": [
+            7809013,
+            76165274
+          ],
+          "size": [
+            17945482,
+            172182468
+          ],
+          "joint": [
+            18869329,
+            181490284
+          ]
+        },
+        "descendants_skip_noops": {
+          "id": [
+            11537676,
+            48643198
+          ],
+          "structure": [
+            11607051,
+            53303827
+          ],
+          "size": [
+            28026165,
+            111796630
+          ],
+          "joint": [
+            29792672,
+            141163316
+          ]
+        },
+        "editclosure": {
+          "id": [
+            9609740,
+            56051133
+          ],
+          "structure": [
+            9568345,
+            52101891
+          ],
+          "size": [
+            22404633,
+            114671222
+          ],
+          "joint": [
+            23527601,
+            98662892
+          ]
+        },
+        "editclosure_bitmap": {
+          "id": [
+            9249633,
+            49480577
+          ],
+          "structure": [
+            9317467,
+            46245034
+          ],
+          "size": [
+            22064928,
+            100409754
+          ],
+          "joint": [
+            22777063,
+            86582040
+          ]
+        }
+      }
+    },
+    {
+      "order": [
+        "editclosure_bitmap",
+        "full_skip_noops",
+        "descendants_skip_noops",
+        "editclosure"
+      ],
+      "elapsed_ns_by_group": {
+        "full_skip_noops": {
+          "id": [
+            8127482,
+            77479032
+          ],
+          "structure": [
+            7848426,
+            76590078
+          ],
+          "size": [
+            18029073,
+            173332740
+          ],
+          "joint": [
+            19035377,
+            182087683
+          ]
+        },
+        "descendants_skip_noops": {
+          "id": [
+            11586050,
+            48868924
+          ],
+          "structure": [
+            11600661,
+            53411666
+          ],
+          "size": [
+            27874747,
+            111362062
+          ],
+          "joint": [
+            29776096,
+            141060833
+          ]
+        },
+        "editclosure": {
+          "id": [
+            9620695,
+            56289525
+          ],
+          "structure": [
+            9561828,
+            52103612
+          ],
+          "size": [
+            22372870,
+            114900825
+          ],
+          "joint": [
+            23445772,
+            98862974
+          ]
+        },
+        "editclosure_bitmap": {
+          "id": [
+            9203761,
+            49596611
+          ],
+          "structure": [
+            9178321,
+            46086637
+          ],
+          "size": [
+            21645124,
+            99774218
+          ],
+          "joint": [
+            24201663,
+            87134502
+          ]
+        }
+      }
+    },
+    {
+      "order": [
+        "full_skip_noops",
+        "descendants_skip_noops",
+        "editclosure",
+        "editclosure_bitmap"
+      ],
+      "elapsed_ns_by_group": {
+        "full_skip_noops": {
+          "id": [
+            7798578,
+            75705038
+          ],
+          "structure": [
+            7799991,
+            76120690
+          ],
+          "size": [
+            18023928,
+            172819609
+          ],
+          "joint": [
+            18975746,
+            182273211
+          ]
+        },
+        "descendants_skip_noops": {
+          "id": [
+            11498437,
+            48759180
+          ],
+          "structure": [
+            11514776,
+            53264604
+          ],
+          "size": [
+            27832152,
+            111143600
+          ],
+          "joint": [
+            30621615,
+            143064595
+          ]
+        },
+        "editclosure": {
+          "id": [
+            9604024,
+            56174573
+          ],
+          "structure": [
+            9588255,
+            52139526
+          ],
+          "size": [
+            22391667,
+            114865205
+          ],
+          "joint": [
+            23460625,
+            98601860
+          ]
+        },
+        "editclosure_bitmap": {
+          "id": [
+            9226764,
+            49454117
+          ],
+          "structure": [
+            9193892,
+            46142858
+          ],
+          "size": [
+            21753865,
+            99796133
+          ],
+          "joint": [
+            22909574,
+            86888772
+          ]
+        }
+      }
+    },
+    {
+      "order": [
+        "descendants_skip_noops",
+        "editclosure",
+        "editclosure_bitmap",
+        "full_skip_noops"
+      ],
+      "elapsed_ns_by_group": {
+        "full_skip_noops": {
+          "id": [
+            7807358,
+            75776393
+          ],
+          "structure": [
+            7826833,
+            76186217
+          ],
+          "size": [
+            18062679,
+            172767770
+          ],
+          "joint": [
+            18999490,
+            182029686
+          ]
+        },
+        "descendants_skip_noops": {
+          "id": [
+            11565640,
+            48760911
+          ],
+          "structure": [
+            11558917,
+            53222671
+          ],
+          "size": [
+            27857475,
+            111415070
+          ],
+          "joint": [
+            29778804,
+            141226115
+          ]
+        },
+        "editclosure": {
+          "id": [
+            9517733,
+            55979024
+          ],
+          "structure": [
+            9484418,
+            51869866
+          ],
+          "size": [
+            22334889,
+            115087100
+          ],
+          "joint": [
+            23391214,
+            98563504
+          ]
+        },
+        "editclosure_bitmap": {
+          "id": [
+            9221641,
+            49191843
+          ],
+          "structure": [
+            9205683,
+            45923219
+          ],
+          "size": [
+            21980074,
+            99969002
+          ],
+          "joint": [
+            23580515,
+            88739648
+          ]
+        }
+      }
+    },
+    {
+      "order": [
+        "editclosure",
+        "editclosure_bitmap",
+        "full_skip_noops",
+        "descendants_skip_noops"
+      ],
+      "elapsed_ns_by_group": {
+        "full_skip_noops": {
+          "id": [
+            7862498,
+            76070701
+          ],
+          "structure": [
+            7859875,
+            76413996
+          ],
+          "size": [
+            18046688,
+            173454307
+          ],
+          "joint": [
+            19019054,
+            182608744
+          ]
+        },
+        "descendants_skip_noops": {
+          "id": [
+            11525102,
+            48731646
+          ],
+          "structure": [
+            11535076,
+            53264740
+          ],
+          "size": [
+            27924301,
+            111739813
+          ],
+          "joint": [
+            30087206,
+            141972398
+          ]
+        },
+        "editclosure": {
+          "id": [
+            9505338,
+            55901860
+          ],
+          "structure": [
+            9483142,
+            52005120
+          ],
+          "size": [
+            22626197,
+            116630362
+          ],
+          "joint": [
+            23388625,
+            98832995
+          ]
+        },
+        "editclosure_bitmap": {
+          "id": [
+            9290872,
+            49613224
+          ],
+          "structure": [
+            9278973,
+            46106152
+          ],
+          "size": [
+            23196382,
+            100191835
+          ],
+          "joint": [
+            22925355,
+            87344812
+          ]
+        }
+      }
+    },
+    {
+      "order": [
+        "editclosure_bitmap",
+        "full_skip_noops",
+        "descendants_skip_noops",
+        "editclosure"
+      ],
+      "elapsed_ns_by_group": {
+        "full_skip_noops": {
+          "id": [
+            7834043,
+            75956865
+          ],
+          "structure": [
+            7838250,
+            76361105
+          ],
+          "size": [
+            18072435,
+            173097400
+          ],
+          "joint": [
+            19006127,
+            182289388
+          ]
+        },
+        "descendants_skip_noops": {
+          "id": [
+            11551642,
+            48784430
+          ],
+          "structure": [
+            11573788,
+            53432479
+          ],
+          "size": [
+            28134140,
+            112017798
+          ],
+          "joint": [
+            29913543,
+            141506812
+          ]
+        },
+        "editclosure": {
+          "id": [
+            9606590,
+            56504259
+          ],
+          "structure": [
+            9561246,
+            52414840
+          ],
+          "size": [
+            22406208,
+            114996423
+          ],
+          "joint": [
+            23503682,
+            98705593
+          ]
+        },
+        "editclosure_bitmap": {
+          "id": [
+            9250825,
+            49677719
+          ],
+          "structure": [
+            9244800,
+            46346048
+          ],
+          "size": [
+            21746964,
+            99803700
+          ],
+          "joint": [
+            22918180,
+            86971329
+          ]
+        }
+      }
+    }
+  ],
+  "summary": {
+    "full_skip_noops": {
+      "init_ns_median": 52898247.0,
+      "update_and_state_ns_median": 508704809.5,
+      "update_and_state_ns_range": [
+        505517177,
+        513836787
+      ],
+      "total_ns_median": 561603056.5
+    },
+    "descendants_skip_noops": {
+      "init_ns_median": 81154700.5,
+      "update_and_state_ns_median": 355725058.0,
+      "update_and_state_ns_range": [
+        354624767,
+        393787570
+      ],
+      "total_ns_median": 436847457.0
+    },
+    "editclosure": {
+      "init_ns_median": 65094022.5,
+      "update_and_state_ns_median": 322148458.0,
+      "update_and_state_ns_range": [
+        320551148,
+        325485185
+      ],
+      "total_ns_median": 387618009.0
+    },
+    "editclosure_bitmap": {
+      "init_ns_median": 63465225.0,
+      "update_and_state_ns_median": 282870446.5,
+      "update_and_state_ns_range": [
+        281604358,
+        285435457
+      ],
+      "total_ns_median": 346511941.0
+    }
+  },
+  "groups": {
+    "id": {
+      "full_skip_noops": {
+        "init_ns_median": 7859293.5,
+        "update_and_state_ns_median": 76173197.5,
+        "update_and_state_ns_range": [
+          75679151,
+          79281437
+        ],
+        "total_ns_median": 84032491.0
+      },
+      "descendants_skip_noops": {
+        "init_ns_median": 11588535.5,
+        "update_and_state_ns_median": 48826677.0,
+        "update_and_state_ns_range": [
+          48643198,
+          50897363
+        ],
+        "total_ns_median": 60395523.0
+      },
+      "editclosure": {
+        "init_ns_median": 9615217.5,
+        "update_and_state_ns_median": 56272299.0,
+        "update_and_state_ns_range": [
+          55901860,
+          57043481
+        ],
+        "total_ns_median": 65913503.5
+      },
+      "editclosure_bitmap": {
+        "init_ns_median": 9283546.5,
+        "update_and_state_ns_median": 49627172.5,
+        "update_and_state_ns_range": [
+          49191843,
+          51244095
+        ],
+        "total_ns_median": 58916320.0
+      }
+    },
+    "structure": {
+      "full_skip_noops": {
+        "init_ns_median": 7857952.0,
+        "update_and_state_ns_median": 76485610.5,
+        "update_and_state_ns_range": [
+          76120690,
+          76961037
+        ],
+        "total_ns_median": 84356187.5
+      },
+      "descendants_skip_noops": {
+        "init_ns_median": 11603856.0,
+        "update_and_state_ns_median": 53422072.5,
+        "update_and_state_ns_range": [
+          53222671,
+          83122325
+        ],
+        "total_ns_median": 65009297.0
+      },
+      "editclosure": {
+        "init_ns_median": 9578300.0,
+        "update_and_state_ns_median": 52176283.5,
+        "update_and_state_ns_range": [
+          51869866,
+          52946241
+        ],
+        "total_ns_median": 61784710.0
+      },
+      "editclosure_bitmap": {
+        "init_ns_median": 9270033.5,
+        "update_and_state_ns_median": 46217873.0,
+        "update_and_state_ns_range": [
+          45923219,
+          46691284
+        ],
+        "total_ns_median": 55507153.5
+      }
+    },
+    "size": {
+      "full_skip_noops": {
+        "init_ns_median": 18060399.5,
+        "update_and_state_ns_median": 173143438.0,
+        "update_and_state_ns_range": [
+          172182468,
+          175158061
+        ],
+        "total_ns_median": 191226165.0
+      },
+      "descendants_skip_noops": {
+        "init_ns_median": 27978335.5,
+        "update_and_state_ns_median": 111712300.5,
+        "update_and_state_ns_range": [
+          111143600,
+          118952913
+        ],
+        "total_ns_median": 139743454.5
+      },
+      "editclosure": {
+        "init_ns_median": 22405420.5,
+        "update_and_state_ns_median": 114949316.5,
+        "update_and_state_ns_range": [
+          114060738,
+          116630362
+        ],
+        "total_ns_median": 137403602.5
+      },
+      "editclosure_bitmap": {
+        "init_ns_median": 21792337.0,
+        "update_and_state_ns_median": 100004630.0,
+        "update_and_state_ns_range": [
+          99576354,
+          100409754
+        ],
+        "total_ns_median": 121875417.5
+      }
+    },
+    "joint": {
+      "full_skip_noops": {
+        "init_ns_median": 19027215.5,
+        "update_and_state_ns_median": 182443084.0,
+        "update_and_state_ns_range": [
+          181490284,
+          183688108
+        ],
+        "total_ns_median": 201461656.5
+      },
+      "descendants_skip_noops": {
+        "init_ns_median": 29931674.0,
+        "update_and_state_ns_median": 141638946.0,
+        "update_and_state_ns_range": [
+          141060833,
+          143697292
+        ],
+        "total_ns_median": 171570620.0
+      },
+      "editclosure": {
+        "init_ns_median": 23528558.5,
+        "update_and_state_ns_median": 98769294.0,
+        "update_and_state_ns_range": [
+          98256882,
+          99337668
+        ],
+        "total_ns_median": 122215447.5
+      },
+      "editclosure_bitmap": {
+        "init_ns_median": 22921767.5,
+        "update_and_state_ns_median": 87052915.5,
+        "update_and_state_ns_range": [
+          86502303,
+          88739648
+        ],
+        "total_ns_median": 110044251.5
+      }
+    }
+  }
+}
