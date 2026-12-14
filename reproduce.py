@@ -156,6 +156,19 @@ def rescore_dmr(args):
         print(f"Reproduced GNNCoref {model} paired contrasts", flush=True)
 
 
+def rescore_dmr_writeback(args):
+    from benchmarks.edit_closure_dmr_writeback_replay import verify_table
+
+    check_assets()
+    out = args.output.resolve()
+    out.mkdir(parents=True, exist_ok=False)
+    fixture = load(ROOT / "assets/dmr-writeback-paired.json.gz")
+    for name, data in fixture.items():
+        filename = f"dmr-writeback-{name}.csv"
+        count = verify_table(data["panels"], ROOT / "results" / filename, out / filename, data["split_column"])
+        print(f"Reproduced {count} DMR writeback contrasts for {name}", flush=True)
+
+
 def controlled(args):
     from benchmarks import benchmark_edit_closure_budget_stress as budget
 
@@ -248,7 +261,8 @@ def raw_dmr(args):
 def main():
     parser = ArgumentParser(description=__doc__)
     modes = parser.add_subparsers(dest="mode", required=True)
-    tasks = {"offline": offline, "rescore-dmr": rescore_dmr, "controlled": controlled,
+    tasks = {"offline": offline, "rescore-dmr": rescore_dmr, "rescore-dmr-writeback": rescore_dmr_writeback,
+             "controlled": controlled,
              "fetch-dmr": fetch_dmr, "dmr": raw_dmr}
     for name, task in tasks.items():
         mode = modes.add_parser(name)

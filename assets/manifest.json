@@ -86,5 +86,17 @@
   "results/paper-tables.json": {
     "sha256": "359f588752b861964a92aaf248d5d12b4b9128e3af1e1fee76eb4f4b4fa91aca",
     "origin": "EditClosure paper, main-table snapshot"
+  },
+  "results/dmr-writeback-writer.csv": {
+    "sha256": "891498f4a79856957235187f4103f031ad9ce1c101084fb4aba2339d2256b6a1",
+    "origin": "benchmarks/results/edit_closure_dmr_route_repair/scoped-allocation/joint-residuals/all-comparisons.csv"
+  },
+  "results/dmr-writeback-components.csv": {
+    "sha256": "3ce519e247f0ad942dd48f2d29d21d0ec37073f8613ddfadbb90ef9a57b2689e",
+    "origin": "benchmarks/results/edit_closure_dmr_route_repair/scoped-allocation/preparation-components/comparisons.csv"
+  },
+  "assets/dmr-writeback-paired.json.gz": {
+    "sha256": "059b5ba4a29a5a3e749da459393839358cb6e708ade047cc5e64f398b845999f",
+    "origin": "De-identified scores from joint-residuals and preparation-components training replay fixtures"
   }
 }
