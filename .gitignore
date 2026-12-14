@@ -9,3 +9,8 @@ runs/
 *.joblib
 *.pt
 *.safetensors
+
+# Archived evidence and generated benchmark artifacts
+/assets/
+/results/
+/benchmarks/results/
