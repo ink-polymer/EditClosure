@@ -16,7 +16,7 @@ from . import edit_closure_trippy as trippy
 from .edit_closure_copy_challenge import encode
 from .edit_closure_crosswoz import cached
 from .edit_closure_multiwoz_reader import raw_text, text_bundle
-from .results.edit_closure_directed_endpoints_20261124.verify import intervals
+from .replays.edit_closure_directed_endpoints_20261124.verify import intervals
 
 
 ARMS = ('independent', 'fixed_plan', 'closed_replan', 'trippy_mpnet', 'typed_peer')

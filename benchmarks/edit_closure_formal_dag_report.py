@@ -21,7 +21,7 @@ from experiments.io import atomic_json, read_checked_json, read_frozen_run, sha,
 from experiments.metrics import TrajectoryMetrics
 from experiments.run import evaluation_case_seed
 from . import edit_closure_dag_text as candidate
-from .results.edit_closure_blind_intake_20261126 import verify_dag_text as original
+from .replays.edit_closure_blind_intake_20261126 import verify_dag_text as original
 
 
 METRICS = ('whole_state_exact', 'whole_trajectory_exact', 'changed', 'unchanged')

@@ -2,9 +2,9 @@ from itertools import product
 
 import pytest
 
+from benchmarks.edit_closure_bootstrap_tail import exact_interval
 from benchmarks.edit_closure_dag_bitmap import BitmapDAG
 from benchmarks.edit_closure_dag_text import execute, learn, parse_context, parse_edit
-from benchmarks.results.edit_closure_blind_intake_20261126.verify_dag_text import exact_interval
 from experiments.data import Program, context_text
 
 

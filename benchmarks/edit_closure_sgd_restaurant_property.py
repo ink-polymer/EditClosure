@@ -2,6 +2,7 @@
 
 from dataclasses import replace
 
+from benchmarks.replays import replay_source
 from experiments.io import sha
 from . import edit_closure_sgd_booking_quantities as closure
 from . import edit_closure_sgd_property_amenities as property_amenity
@@ -23,12 +24,12 @@ def identities(campaign, booking_freeze, margin):
     property_path = campaign/'sgd-property-amenity'/'freeze.json'
     property_parent = campaign/'sgd-property-update'/'freeze.json'
     price, amenity, prior = (read(p) for p in (price_path, property_path, property_parent))
-    if (price['source'] != sha(campaign/'sgd_restaurant_price_override.py')
+    if (price['source'] != sha(replay_source(campaign/'sgd_restaurant_price_override.py'))
             or price['policy'] != sha(restaurant_price.__file__) or price['route'] != sha(route.__file__)
             or price['parent'] != booking_freeze or price['read_budget'] != 1 or price['margin'] != margin
             or price['selected'] != PRICE_SELECTION or PRICE_SELECTION not in price['admitted']):
         raise ValueError('The training-selected SGD restaurant policy changed')
-    if (amenity['source'] != sha(campaign/'sgd_property_amenity_replay.py')
+    if (amenity['source'] != sha(replay_source(campaign/'sgd_property_amenity_replay.py'))
             or amenity['policy'] != sha(property_amenity.__file__) or amenity['read_budget'] != 1
             or amenity['parent'] != sha(property_parent) or prior['base'] != booking_freeze
             or amenity['selected'] != PROPERTY_SELECTION or PROPERTY_SELECTION not in amenity['admitted']):

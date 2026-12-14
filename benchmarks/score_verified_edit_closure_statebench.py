@@ -7,7 +7,7 @@ from types import SimpleNamespace
 from experiments.io import sha
 from . import edit_closure_statebench_rescreen as rescreen
 from .edit_closure_statebench_qwen_resume import verify_completed
-from .results.edit_closure_blind_intake_20261126.verify_statebench_rescreen import verify
+from .replays.edit_closure_blind_intake_20261126.verify_statebench_rescreen import verify
 
 
 def campaign_paths(campaign, original, output):

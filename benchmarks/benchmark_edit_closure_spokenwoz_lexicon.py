@@ -14,7 +14,7 @@ from . import benchmark_edit_closure_spokenwoz_portfolio as study
 from .edit_closure_copy_rank import fit_reranker
 from .edit_closure_entity_belief import valid
 from .edit_closure_open_replan import opening
-from .results.edit_closure_spokenwoz_portfolio_20261125.name_coverage import lexicon
+from .replays.edit_closure_spokenwoz_portfolio_20261125.name_coverage import lexicon
 
 
 reader, guard = study.reader, study.guard

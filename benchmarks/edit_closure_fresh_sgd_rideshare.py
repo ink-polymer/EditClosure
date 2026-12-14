@@ -34,7 +34,7 @@ def frozen_recipe():
 
 
 def switches(dialogues, addresses, models, configuration, recap):
-    from .results.edit_closure_blind_intake_20261126.sgd_confirmed_repairs_replay import JOINT
+    from .replays.edit_closure_blind_intake_20261126.sgd_confirmed_repairs_replay import JOINT
 
     rides = [d for d in dialogues if d.service == policy.SERVICE]
     pending = {key: {'history': menu} for key, menu in addresses.items() if key[1] == policy.SERVICE}

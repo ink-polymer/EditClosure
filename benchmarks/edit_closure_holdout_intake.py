@@ -17,8 +17,8 @@ from .edit_closure_copy_challenge import ARCHIVE_SHA
 from .edit_closure_crosswoz import ARCHIVES, public_frames, to_dialogue
 from .edit_closure_dialogue import read_split
 from .edit_closure_source_cohort import past_taxi_prefixes
-from .results.edit_closure_paper_matrix_20261125.audit_public_alternatives import WORDS, fingerprint, references
-from .results.edit_closure_public_source_extension_20261126.audit import identity, source_menu, spoken_pool
+from .replays.edit_closure_paper_matrix_20261125.audit_public_alternatives import WORDS, fingerprint, references
+from .replays.edit_closure_public_source_extension_20261126.audit import identity, source_menu, spoken_pool
 
 
 GROUPS = {

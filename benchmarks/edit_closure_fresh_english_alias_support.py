@@ -19,7 +19,7 @@ ROOT = guard.RESULTS
 
 
 def identities():
-    from .results.edit_closure_blind_intake_20261126 import english_alias_support_replay as study
+    from .replays.edit_closure_blind_intake_20261126 import english_alias_support_replay as study
 
     prior = guard.identities(guard.RESPONSE_MODE)
     package = ROOT/'english-alias-support'
@@ -58,7 +58,7 @@ class Candidate:
         return self.parent.observed_frame(frame, paid, payload)
 
     def prepare(self, frame, prefix, section, messages, seed, models):
-        from .results.edit_closure_blind_intake_20261126 import english_read_dominance_replay as replay
+        from .replays.edit_closure_blind_intake_20261126 import english_read_dominance_replay as replay
 
         incumbent, edits = self.parent.prepare(frame, prefix, section, messages, seed, models)
         case = frame.case
@@ -123,7 +123,7 @@ def replay_group(source, group, roster, paths, models, parent, catalog):
 
 
 def predict_release(args, frozen):
-    from .results.edit_closure_blind_intake_20261126 import english_read_dominance_replay as replay
+    from .replays.edit_closure_blind_intake_20261126 import english_read_dominance_replay as replay
 
     if frozen.get('english_candidate') != MODE or frozen.get('english_prediction') != identities():
         raise ValueError('Native alias-aware replay requires its frozen training configuration')

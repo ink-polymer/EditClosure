@@ -10,7 +10,7 @@ from scipy.special import softmax
 
 from experiments.io import atomic_json, sha
 from . import benchmark_edit_closure_sgd_shared_posterior as shared
-from .results.edit_closure_sgd_service_robust_20261125.verify import intervals
+from .replays.edit_closure_sgd_service_robust_20261125.verify import intervals
 
 
 branch, rank, previous = shared.branch, shared.rank, shared.previous

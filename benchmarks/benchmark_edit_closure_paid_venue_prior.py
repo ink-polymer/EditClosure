@@ -12,7 +12,7 @@ from experiments.io import atomic_json, sha
 from . import benchmark_edit_closure_route_residual as diagnostic
 from . import edit_closure_paid_venue_prior as candidate
 from . import edit_closure_public_venue_completion as completion
-from .results.edit_closure_directed_endpoints_20261124.verify import intervals
+from .replays.edit_closure_directed_endpoints_20261124.verify import intervals
 
 
 route, trial, guard = diagnostic.route, diagnostic.trial, diagnostic.guard

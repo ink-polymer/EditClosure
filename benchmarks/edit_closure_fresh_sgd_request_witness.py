@@ -2,6 +2,7 @@
 
 from pathlib import Path
 
+from benchmarks.replays import replay_source
 from experiments.io import sha
 from . import edit_closure_sgd_quantity_scope as scope
 from . import edit_closure_sgd_request_act as request_act
@@ -33,7 +34,7 @@ def identities(quantity):
     for name, lock in locks.items():
         module = STAGES[name][2]
         selection = lock['picked' if name == 'route' else 'selected']
-        if (lock['source'] != sha(files[name].parents[1]/'replay.py')
+        if (lock['source'] != sha(replay_source(files[name].parents[1]/'replay.py'))
                 or lock['policy' if name == 'route' else 'rule'] != sha(module.__file__)
                 or lock[names[name]] != parents[name] or lock['read_budget'] != 1
                 or selection not in module.MODES or selection not in lock['admitted']):

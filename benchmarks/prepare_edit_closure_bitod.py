@@ -5,7 +5,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 from experiments.io import atomic_json, sha
-from .results.edit_closure_factorial_20261126 import audit_bitod
+from .replays.edit_closure_factorial_20261126 import audit_bitod
 
 
 ROOT = Path(__file__).resolve().parent/'results'

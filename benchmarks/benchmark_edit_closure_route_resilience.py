@@ -13,8 +13,8 @@ from . import edit_closure_grounded_alias_replan as baseline
 from . import edit_closure_route_resilience as experiment
 from .benchmark_edit_closure_alias_bindings import prior
 from .edit_closure_open_replan import materialize
-from .results.edit_closure_directed_endpoints_20261124.verify import intervals
-from .results.edit_closure_joint_venues_20261125.verify import zero_mass
+from .replays.edit_closure_directed_endpoints_20261124.verify import intervals
+from .replays.edit_closure_joint_venues_20261125.verify import zero_mass
 
 
 def score(key, frame, receipt):

@@ -20,7 +20,7 @@ from .edit_closure_crosswoz import to_dialogue
 from .edit_closure_multiwoz_reader import MODEL_REVISION, raw_text
 from .edit_closure_open_replan import materialize
 from .edit_closure_source_cohort import past_taxi_prefixes
-from .results.edit_closure_replan_guard_20261126 import replay as shared
+from .replays.edit_closure_replan_guard_20261126 import replay as shared
 
 
 BASE = trippy.paper.BASE

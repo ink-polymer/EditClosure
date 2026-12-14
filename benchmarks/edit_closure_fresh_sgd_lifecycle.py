@@ -32,9 +32,9 @@ def _screen(summary, folds, mode):
 
 
 def frozen_recipe():
-    from .results.edit_closure_blind_intake_20261126 import sgd_airline_lifecycle_replay as air_run
-    from .results.edit_closure_blind_intake_20261126 import sgd_bank_lifecycle_replay as bank_run
-    from .results.edit_closure_blind_intake_20261126 import sgd_hospitality_scope_replay as lodging_run
+    from .replays.edit_closure_blind_intake_20261126 import sgd_airline_lifecycle_replay as air_run
+    from .replays.edit_closure_blind_intake_20261126 import sgd_bank_lifecycle_replay as bank_run
+    from .replays.edit_closure_blind_intake_20261126 import sgd_hospitality_scope_replay as lodging_run
 
     previous, configuration, recap_mode = confirmed.frozen_recipe()
     root = Path(bank_run.__file__).parent
@@ -85,7 +85,7 @@ def evidence(dialogue, turn, history, chosen, receipt_mode):
 
 
 def updated_tables(dialogue, prefix, history, models, configuration, recap_mode, grid, chosen, merged):
-    from .results.edit_closure_blind_intake_20261126.sgd_confirmed_repairs_replay import JOINT
+    from .replays.edit_closure_blind_intake_20261126.sgd_confirmed_repairs_replay import JOINT
 
     runtime = configuration[0]
     settings = runtime['booking_receipt_route']

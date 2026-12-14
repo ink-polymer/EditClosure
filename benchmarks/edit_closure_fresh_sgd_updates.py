@@ -4,6 +4,7 @@ from pathlib import Path
 
 import numpy as np
 
+from benchmarks.replays import replay_source
 from experiments.io import sha
 from . import edit_closure_bootstrap_tail as bootstrap_tail
 from . import edit_closure_fresh_sgd_request_witness as witness_update
@@ -21,9 +22,9 @@ from . import edit_closure_sgd_transaction_receipts as transaction_route
 from . import edit_closure_sgd_ungrounded_attributes as attributes
 from . import edit_closure_sgd_unread_requests as unread_requests
 from .edit_closure_holdout_intake import read
-from .results.edit_closure_sgd_count_revisions_20261127 import replay as revision
-from .results.edit_closure_sgd_quantity_scope_20261127 import replay as scope_replay
-from .results.edit_closure_sgd_unread_commitment_20261127 import replay as unread
+from .replays.edit_closure_sgd_count_revisions_20261127 import replay as revision
+from .replays.edit_closure_sgd_quantity_scope_20261127 import replay as scope_replay
+from .replays.edit_closure_sgd_unread_commitment_20261127 import replay as unread
 
 
 COMPOSITION = revision.ORIG
@@ -125,7 +126,7 @@ def identities(inputs, *, scoped=False, request_witness=False, cabin_inquiry=Fal
         campaign = witness_update.RESULTS/'edit_closure_blind_intake_20261126'
         path = campaign/'sgd-cabin-inquiry'/'freeze.json'
         selected = read(path)
-        if (selected['source'] != sha(campaign/'sgd_cabin_inquiry_replay.py') or selected['rule'] != sha(cabin.__file__)
+        if (selected['source'] != sha(replay_source(campaign/'sgd_cabin_inquiry_replay.py')) or selected['rule'] != sha(cabin.__file__)
                 or selected['parent'] != result['request_witness']['freezes']['route'] or selected['read_budget'] != 1
                 or selected['selected'] not in cabin.MODES or selected['selected'] not in selected['admitted']):
             raise ValueError('The frozen SGD cabin-inquiry stage changed')
@@ -133,7 +134,7 @@ def identities(inputs, *, scoped=False, request_witness=False, cabin_inquiry=Fal
     if public_receipt_route:
         path = campaign/'sgd-public-receipt-route'/'freeze.json'
         selected = read(path)
-        if (selected['source'] != sha(campaign/'sgd_public_receipt_route_replay.py')
+        if (selected['source'] != sha(replay_source(campaign/'sgd_public_receipt_route_replay.py'))
                 or selected['rule'] != sha(public_route.__file__) or selected['parent'] != result[CABIN_MODE]['freeze']
                 or selected['read_budget'] != 1 or selected['margin'] != result['request_witness']['margin']
                 or selected['selected'] not in public_route.MODES or selected['selected'] not in selected['admitted']):
@@ -142,7 +143,7 @@ def identities(inputs, *, scoped=False, request_witness=False, cabin_inquiry=Fal
     if transaction_receipt_route:
         path = campaign/'sgd-transaction-receipt-route'/'freeze.json'
         selected = read(path)
-        if (selected['source'] != sha(campaign/'sgd_transaction_receipt_replay.py')
+        if (selected['source'] != sha(replay_source(campaign/'sgd_transaction_receipt_replay.py'))
                 or selected['rule'] != sha(transaction_route.__file__) or selected['parent'] != result[PUBLIC_ROUTE_MODE]['freeze']
                 or selected['read_budget'] != 1 or selected['margin'] != result[PUBLIC_ROUTE_MODE]['margin']
                 or selected['interval_guard'] != sha(bootstrap_tail.__file__)
@@ -152,7 +153,7 @@ def identities(inputs, *, scoped=False, request_witness=False, cabin_inquiry=Fal
     if unread_request_route:
         path = campaign/'sgd-unread-request-route'/'freeze.json'
         selected = read(path)
-        if (selected['source'] != sha(campaign/'sgd_unread_request_replay.py')
+        if (selected['source'] != sha(replay_source(campaign/'sgd_unread_request_replay.py'))
                 or selected['rule'] != sha(unread_requests.__file__) or selected['parent'] != result[TRANSACTION_ROUTE_MODE]['freeze']
                 or selected['itinerary'] != sha(unread_requests.itinerary.__file__) or selected['read_budget'] != 1
                 or selected['interval_guard'] != sha(bootstrap_tail.__file__)
@@ -163,7 +164,7 @@ def identities(inputs, *, scoped=False, request_witness=False, cabin_inquiry=Fal
     if booking_receipt_route:
         path = campaign/'sgd-booking-receipt-route'/'freeze.json'
         selected = read(path)
-        if (selected['source'] != sha(campaign/'sgd_booking_receipt_replay.py')
+        if (selected['source'] != sha(replay_source(campaign/'sgd_booking_receipt_replay.py'))
                 or selected['rule'] != sha(booking.__file__) or selected['parent'] != result[UNREAD_REQUEST_MODE]['freeze']
                 or selected['read_budget'] != 1 or selected['margin'] != result[UNREAD_REQUEST_MODE]['margin']
                 or selected['interval_guard'] != sha(bootstrap_tail.__file__)
@@ -173,7 +174,7 @@ def identities(inputs, *, scoped=False, request_witness=False, cabin_inquiry=Fal
     if carrier_intent:
         path = campaign/'sgd-carrier-intent'/'freeze.json'
         selected = read(path)
-        if (selected['source'] != sha(campaign/'sgd_carrier_intent_replay.py')
+        if (selected['source'] != sha(replay_source(campaign/'sgd_carrier_intent_replay.py'))
                 or selected['policy'] != sha(carrier.__file__) or selected['itinerary'] != sha(carrier.itinerary.__file__)
                 or selected['parent'] != result[BOOKING_RECEIPT_MODE]['freeze']
                 or (selected['read_budget'], selected['design_rate']) != (1, .25)
@@ -183,7 +184,7 @@ def identities(inputs, *, scoped=False, request_witness=False, cabin_inquiry=Fal
     if quantity_receipt_route:
         path = campaign/'sgd-quantity-receipt-route'/'freeze.json'
         selected = read(path)
-        if (selected['source'] != sha(campaign/'sgd_quantity_receipt_replay.py')
+        if (selected['source'] != sha(replay_source(campaign/'sgd_quantity_receipt_replay.py'))
                 or selected['policy'] != sha(quantity_receipts.__file__)
                 or selected['revision'] != sha(quantity_receipts.revisions.__file__)
                 or selected['parent'] != result[CARRIER_INTENT_MODE]['freeze'] or selected['read_budget'] != 1
@@ -194,7 +195,7 @@ def identities(inputs, *, scoped=False, request_witness=False, cabin_inquiry=Fal
     if ungrounded_attributes:
         path = campaign/'sgd-ungrounded-attributes'/'freeze.json'
         selected = read(path)
-        if (selected['source'] != sha(campaign/'sgd_ungrounded_attribute_replay.py')
+        if (selected['source'] != sha(replay_source(campaign/'sgd_ungrounded_attribute_replay.py'))
                 or selected['policy'] != sha(attributes.__file__) or selected['cabin'] != sha(attributes.cabin.__file__)
                 or selected['boolean'] != sha(attributes.boolean.__file__)
                 or selected['parent'] != result[QUANTITY_RECEIPT_MODE]['freeze'] or selected['read_budget'] != 1
@@ -205,7 +206,7 @@ def identities(inputs, *, scoped=False, request_witness=False, cabin_inquiry=Fal
         path = campaign/'sgd-carrier-composition'/'freeze.json'
         selected = read(path)
         dependencies = {m.__name__: sha(m.__file__) for m in (composition.requests, composition.carrier, composition.unread)}
-        if (selected['source'] != sha(campaign/'sgd_carrier_composition_replay.py')
+        if (selected['source'] != sha(replay_source(campaign/'sgd_carrier_composition_replay.py'))
                 or selected['policy'] != sha(composition.__file__) or selected['dependencies'] != dependencies
                 or selected['parent'] != result[UNGROUNDED_ATTRIBUTE_MODE]['freeze'] or selected['read_budget'] != 1
                 or selected['selected'] != CARRIER_COMPOSITION_MODE or selected['admitted'] is not True):
@@ -216,7 +217,7 @@ def identities(inputs, *, scoped=False, request_witness=False, cabin_inquiry=Fal
         selected = read(path)
         policy = booking_quantities_policy
         dependencies = {m.__name__: sha(m.__file__) for m in (policy.revisions, policy.quantity, policy.unread)}
-        if (selected['source'] != sha(campaign/'sgd_booking_quantity_replay.py')
+        if (selected['source'] != sha(replay_source(campaign/'sgd_booking_quantity_replay.py'))
                 or selected['policy'] != sha(policy.__file__) or selected['dependencies'] != dependencies
                 or selected['parent'] != result[CARRIER_COMPOSITION_MODE]['freeze'] or selected['read_budget'] != 1
                 or selected['selected'] not in policy.MODES or selected['selected'] not in selected['admitted']):

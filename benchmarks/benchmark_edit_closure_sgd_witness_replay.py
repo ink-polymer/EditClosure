@@ -9,7 +9,7 @@ import numpy as np
 from experiments.io import atomic_json, sha
 from . import benchmark_edit_closure_sgd_read_responsibility as candidate
 from . import benchmark_edit_closure_sgd_refit_screen as screen
-from .results.edit_closure_sgd_service_robust_20261125.verify import intervals
+from .replays.edit_closure_sgd_service_robust_20261125.verify import intervals
 
 
 energy, joint, rank, shared = candidate.energy, candidate.joint, candidate.rank, candidate.shared

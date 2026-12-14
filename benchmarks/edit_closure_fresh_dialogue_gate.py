@@ -23,8 +23,8 @@ from . import edit_closure_fresh_sgd_rideshare as sgd_rideshare
 from . import edit_closure_holdout_intake as intake
 from . import edit_closure_integer_bootstrap_tail as integer_tail
 from . import edit_closure_mpnet_snapshot as mpnet_snapshot
-from .results.edit_closure_directed_endpoints_20261124.verify import intervals as english_intervals
-from .results.edit_closure_sgd_service_robust_20261125.verify import intervals as sgd_intervals
+from .replays.edit_closure_directed_endpoints_20261124.verify import intervals as english_intervals
+from .replays.edit_closure_sgd_service_robust_20261125.verify import intervals as sgd_intervals
 
 
 RESULTS = Path(__file__).resolve().parent/'results'

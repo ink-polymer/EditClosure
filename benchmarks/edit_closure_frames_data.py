@@ -13,10 +13,10 @@ from . import edit_closure_mpnet_snapshot as mpnet
 from .edit_closure_copy_challenge import ARCHIVE_SHA as DSTC9_SHA, encode
 from .edit_closure_crosswoz import ARCHIVES
 from .prepare_edit_closure_bitod_splits import SPLIT_DIGESTS
-from .results.edit_closure_blind_intake_20261126.audit_timed_dialogue_releases import FRAMES_SHA
-from .results.edit_closure_blind_intake_20261126.prepare_dialmage import RELEASE as DIALMAGE_SHA
-from .results.edit_closure_blind_intake_20261126.verify_dialmage_annotations import overlap_receipts
-from .results.edit_closure_factorial_20261126.audit_bitod import read as read_bitod
+from .replays.edit_closure_blind_intake_20261126.audit_timed_dialogue_releases import FRAMES_SHA
+from .replays.edit_closure_blind_intake_20261126.prepare_dialmage import RELEASE as DIALMAGE_SHA
+from .replays.edit_closure_blind_intake_20261126.verify_dialmage_annotations import overlap_receipts
+from .replays.edit_closure_factorial_20261126.audit_bitod import read as read_bitod
 
 
 RESULTS = Path(__file__).resolve().parent/'results'

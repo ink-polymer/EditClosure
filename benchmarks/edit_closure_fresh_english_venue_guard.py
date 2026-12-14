@@ -5,6 +5,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from types import SimpleNamespace
 
+from benchmarks.replays import replay_source
 from experiments.io import sha
 
 from . import edit_closure_accepted_offer_read as accepted
@@ -100,7 +101,7 @@ def identities(mode=MODE):
         receipt = original.intake.read(offer_path)
         roles = list(offer.supported_roles(receipt['training_records']))
         if (receipt['stage'] != 'explicit_venue_offer_training_audit' or receipt['source'] != sha(offer.__file__)
-                or receipt['driver'] != sha(RESULTS/'english_explicit_offer_replay.py')
+                or receipt['driver'] != sha(replay_source(RESULTS/'english_explicit_offer_replay.py'))
                 or receipt['parent'] != identities[JOINT_MODE]['freeze'] or receipt['read_budget'] != 1
                 or receipt['noise'] != .25 or not roles or roles != receipt['roles']
                 or any(receipt[k] != identities[SINGLE_MODE][k] for k in ('training_roster', 'training_release'))):
@@ -108,7 +109,7 @@ def identities(mode=MODE):
         identities[OFFER_MODE] = {'freeze': sha(offer_path), 'roles': roles}
     if mode == RESPONSE_MODE:
         from . import edit_closure_public_response_recovery as response
-        from .results.edit_closure_blind_intake_20261126 import english_public_response_replay as study
+        from .replays.edit_closure_blind_intake_20261126 import english_public_response_replay as study
 
         response_path = RESULTS/'public-response-recovery-scoped'/'freeze.json'
         receipt = original.intake.read(response_path)

@@ -21,8 +21,8 @@ from .evaluate_edit_closure_statebench_holdout import matched_catalog, qwen_mode
 from .matched_statebench_data import state_vector
 from .matched_torch import eval_projected, foundation, init_projector, packed_tokens, program
 from .raw_statebench_data import IGNORED, SLOTS, VALUES
-from .results.edit_closure_statebench_holdout_20261125 import verify as labels_reference
-from .results.edit_closure_statebench_official_nfsm_20261125 import verify as official
+from .replays.edit_closure_statebench_holdout_20261125 import verify as labels_reference
+from .replays.edit_closure_statebench_official_nfsm_20261125 import verify as official
 from .run_raw_statebench import symbolic_replay
 
 

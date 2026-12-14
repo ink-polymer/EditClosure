@@ -23,7 +23,7 @@ from . import benchmark_edit_closure_route_public_choice as public_choice
 from . import benchmark_edit_closure_transport_intent as transport
 from . import benchmark_edit_closure_venue_alias_decode as venue_alias
 from . import edit_closure_spokenwoz as spoken
-from .results.edit_closure_directed_endpoints_20261124.verify import intervals
+from .replays.edit_closure_directed_endpoints_20261124.verify import intervals
 
 
 BASE = Path(__file__).parent / 'results'

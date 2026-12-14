@@ -22,8 +22,8 @@ from .cross_syntax_data import integer_edit, read_bundle
 from .cross_syntax_roles import ADD, ASSIGN, COPY, DEST_FIRST, INCREMENT, SET, SKIP, SOURCE_FIRST, lexical
 from .evaluate_edit_closure_statebench_holdout import inputs_for
 from .raw_statebench_data import IGNORED, NO_EDIT
-from .results.edit_closure_paper_matrix_20261125 import revised_acceptance as prior
-from .results.edit_closure_statebench_official_nfsm_20261125 import verify as official
+from .replays.edit_closure_paper_matrix_20261125 import revised_acceptance as prior
+from .replays.edit_closure_statebench_official_nfsm_20261125 import verify as official
 
 
 RESULTS = dialogue.RESULTS

@@ -9,8 +9,8 @@ from scipy.special import softmax
 
 from experiments.io import atomic_binary, atomic_json, sha
 from . import benchmark_edit_closure_frames_referring as run
-from .results.edit_closure_frames_lineage_20261206.verify import exact_check
-from .results.edit_closure_frames_referring_20261206 import focus_prior, paired_exchange
+from .replays.edit_closure_frames_lineage_20261206.verify import exact_check
+from .replays.edit_closure_frames_referring_20261206 import focus_prior, paired_exchange
 
 
 PARENT = run.PREVIOUS.parent / 'edit_closure_frames_referring_20261206'

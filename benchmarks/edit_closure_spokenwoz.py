@@ -11,7 +11,7 @@ from experiments.io import atomic_json, sha
 from .edit_closure_copy_challenge import encode
 from .edit_closure_crosswoz import public_frames
 from .edit_closure_entities import NULLS, SLOTS, canonical
-from .results.edit_closure_paper_matrix_20261125.audit_public_alternatives import fingerprint, references
+from .replays.edit_closure_paper_matrix_20261125.audit_public_alternatives import fingerprint, references
 
 
 RELEASE_SHA = '96b6ff493a8294ffaf03021c024ef4aa2bfe92f980b84c029c81f2aa0f07f728'

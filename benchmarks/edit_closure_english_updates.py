@@ -12,9 +12,9 @@ from . import edit_closure_relative_slot_fill as relative
 from . import edit_closure_route_pair_binding as binding
 from . import edit_closure_venue_scope as venue
 from .edit_closure_entities import canonical
-from .results.edit_closure_blind_intake_20261126 import english_pair_historical as selection
-from .results.edit_closure_blind_intake_20261126 import english_read_stability as stability
-from .results.edit_closure_public_plan_20261126 import replay as public
+from .replays.edit_closure_blind_intake_20261126 import english_pair_historical as selection
+from .replays.edit_closure_blind_intake_20261126 import english_read_stability as stability
+from .replays.edit_closure_public_plan_20261126 import replay as public
 
 
 RESULTS = Path(__file__).resolve().parent/'results'/'edit_closure_blind_intake_20261126'

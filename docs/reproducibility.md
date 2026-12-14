@@ -21,7 +21,7 @@ python -m benchmarks.edit_closure_noisy_dialogue \
   --presence-aware --output runs/sgd-noise.json
 ~~~
 
-Legacy replay modules take a local artifact directory or checkpoint as specified by their command-line arguments. Structured GPU tooling has an additional dependency set in `requirements-structured.txt`. Generated files belong under `runs/` or another local output directory.
+The historical replay sources are in `benchmarks/replays/`. Their local artifact paths remain under the ignored `benchmarks/results/` directory. Use the original archived checkout for replays that verify frozen source digests. Structured GPU tooling has an additional dependency set in `requirements-structured.txt`. Place fresh run outputs under `runs/` or a separate local directory.
 
 ## Upstream sources
 

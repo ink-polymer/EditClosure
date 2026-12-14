@@ -24,7 +24,7 @@ ADDRESS_REFERENCE = {PREVIOUS: 'candidate', FIXED: OFFER,
 def frozen_recipe():
     # The archived implementation supplies the training witnesses and the same pure
     # prefix compiler. Inference only consumes the training receipts from those runs.
-    from .results.edit_closure_blind_intake_20261126 import sgd_confirmed_repairs_replay as screened
+    from .replays.edit_closure_blind_intake_20261126 import sgd_confirmed_repairs_replay as screened
 
     joint = screened.JOINT
     path = screened.FLIGHT.ROOT/'sgd-confirmed-repairs-20261202'/'freeze.json'
@@ -55,7 +55,7 @@ def frozen_recipe():
 
 
 def frame_tables(dialogue, prefix, history, models, configuration, recap_mode):
-    from .results.edit_closure_blind_intake_20261126.sgd_confirmed_repairs_replay import BASE, JOINT
+    from .replays.edit_closure_blind_intake_20261126.sgd_confirmed_repairs_replay import BASE, JOINT
 
     runtime, selection, *_ = configuration
     visible = native.witness.shared.previous.masked(dialogue, prefix.turn)

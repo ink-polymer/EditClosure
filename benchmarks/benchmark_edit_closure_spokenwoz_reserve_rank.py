@@ -8,7 +8,7 @@ import numpy as np
 
 from experiments.io import atomic_binary, atomic_json, sha
 from . import benchmark_edit_closure_spokenwoz_reserve as reserve
-from .results.edit_closure_spokenwoz_route_alias_20261125.verify import all_panel_intervals
+from .replays.edit_closure_spokenwoz_route_alias_20261125.verify import all_panel_intervals
 
 
 reader, decision, alias = reserve.reader, reserve.decision, reserve.alias

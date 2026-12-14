@@ -5,7 +5,7 @@ from .edit_closure_alias_bindings import AliasedWorld
 from .edit_closure_entities import NULLS
 from .edit_closure_open_replan import materialize
 from .edit_closure_spokenwoz_directional import role_facts
-from .results.edit_closure_spokenwoz_directional_20261125.named import names_only
+from .replays.edit_closure_spokenwoz_directional_20261125.named import names_only
 
 
 def commitment(prefix, places):

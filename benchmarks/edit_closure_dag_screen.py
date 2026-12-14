@@ -16,7 +16,7 @@ from experiments.quality import require_quality
 from . import edit_closure_dag_acceptance as roster_tool
 from . import edit_closure_dag_text as candidate
 from .edit_closure_formal_preflight import HISTORY, extract_archives
-from .results.edit_closure_blind_intake_20261126 import verify_dag_text as diagnostic
+from .replays.edit_closure_blind_intake_20261126 import verify_dag_text as diagnostic
 
 
 CANDIDATE = 'local_dag'

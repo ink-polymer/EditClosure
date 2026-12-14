@@ -20,7 +20,7 @@ from .edit_closure_open_replan import OPEN, materialize, opening
 from .edit_closure_open_spans import visible_prefix
 from .edit_closure_replan import ReplanCase, resolve
 from .edit_closure_route_recovery import CORRECTION, STOP, UNBOUND, route_pair
-from .results.edit_closure_spokenwoz_reader_20261125.verify import ceiling
+from .replays.edit_closure_spokenwoz_reader_20261125.verify import ceiling
 
 
 reader = paid.shared

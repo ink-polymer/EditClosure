@@ -10,7 +10,7 @@ import re
 
 import numpy as np
 
-from experiments.io import sha
+from experiments.io import atomic_binary, sha
 from . import edit_closure_mpnet_snapshot as snapshot
 from .audit_dmr_fastfood_copy_sources import ADDRESS, NODE, parts
 
@@ -161,10 +161,8 @@ def features(cache, training, holdout, weights, batch_size=80):
                 matrix[start:start+len(rows)] = torch.nn.functional.normalize(pooled, dim=1).cpu().numpy()
                 if start % (10*batch_size) == 0:
                     print(f'Encoded {start+len(rows)}/{len(texts)}', flush=True)
-        cache.parent.mkdir(parents=True, exist_ok=True)
-        temporary = cache.with_suffix('.tmp.npz')
-        np.savez(temporary, embeddings=matrix, text_digest=digest, mpnet=sha(model/'model.safetensors'))
-        temporary.replace(cache)
+        with atomic_binary(cache) as stream:
+            np.savez(stream, embeddings=matrix, text_digest=digest, mpnet=sha(model/'model.safetensors'))
     return dict(zip(texts, matrix, strict=True))
 
 

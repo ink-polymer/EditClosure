@@ -1,4 +1,7 @@
-"""Prevent finite paired bootstrap draws from overstating a comparison's sign."""
+"""Compute paired bootstrap bounds and guard their signs."""
+
+from collections import Counter
+from fractions import Fraction
 
 import numpy as np
 
@@ -36,3 +39,28 @@ def guard_zero(rows, differences, bands, family):
     guarded[..., 1][lower] = np.minimum(guarded[..., 1][lower], 0.)
     guarded[..., 2][upper] = np.maximum(guarded[..., 2][upper], 0.)
     return guarded
+
+
+def exact_interval(cluster, sample_width, family):
+    """Exact percentile interval of the paired cluster bootstrap for equal cluster sizes."""
+    choices = Counter(cluster)
+    sampled = Counter({0: 1})
+    for _ in cluster:
+        next_counts = Counter()
+        for total, n in sampled.items():
+            for value, m in choices.items():
+                next_counts[total+value] += n*m
+        sampled = next_counts
+    scale = 100./(len(cluster)*sample_width)
+    total = len(cluster)**len(cluster)
+
+    def quantile(q):
+        cumulative = 0
+        for value, count in sorted(sampled.items()):
+            cumulative += count
+            if cumulative*q.denominator >= q.numerator*total:
+                return value*scale
+        raise ValueError('Incomplete bootstrap distribution')
+
+    tail = Fraction(1, 40*family)
+    return [sum(cluster)*scale, quantile(tail), quantile(1-tail)]

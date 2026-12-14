@@ -22,7 +22,7 @@ from .edit_closure_policy_portfolio import select_portfolio
 from .edit_closure_route_recovery import RouteOverlay, visible_routes
 from .edit_closure_source_cohort import frame_record, read_archive, released
 from .edit_closure_source_verifier import fit_verifier
-from .results.edit_closure_source_verifier_20261124.route_recovery import masked_development
+from .replays.edit_closure_source_verifier_20261124.route_recovery import masked_development
 
 
 TESTS = ('crosswoz_test', 'dstc9_public', 'metadata_taxi')
@@ -35,7 +35,7 @@ CODE = ('benchmark_edit_closure_complete.py', 'edit_closure_policy_portfolio.py'
         'edit_closure_copy_rank.py', 'edit_closure_taxi_pairs.py', 'edit_closure_crosswoz.py', 'edit_closure_copy_challenge.py',
         'edit_closure_entities.py', 'edit_closure_open_replan.py', 'edit_closure_taxi_activity.py',
         'edit_closure_taxi_state.py', 'edit_closure_entity_belief.py', 'edit_closure_multiwoz_reader.py',
-        'edit_closure_entity_context.py', 'results/edit_closure_source_verifier_20261124/route_recovery.py')
+        'edit_closure_entity_context.py', 'replays/edit_closure_source_verifier_20261124/route_recovery.py')
 
 
 def model_paths(reader, parser, old, verifier):

@@ -19,7 +19,7 @@ GPU = 'NVIDIA A100-PCIE-40GB'
 GROUPS = ('id', 'structure', 'size', 'joint')
 HERE = Path(__file__).resolve().parent
 CLOSED_SOURCES = {'source': HERE/'edit_closure_formal_dag_report.py', 'solver': HERE/'edit_closure_dag_text.py',
-                  'fit_source': HERE/'results/edit_closure_blind_intake_20261126/verify_dag_text.py'}
+                  'fit_source': HERE/'replays/edit_closure_blind_intake_20261126/verify_dag_text.py'}
 DIRECT = 'fresh_direct'
 FOUNDATION_SEED = 17
 FOUNDATION_MANIFEST = 'c5d4c077109cf331795ccba4fd9496edc1a4902df4a648b4b84be7091546643a'
